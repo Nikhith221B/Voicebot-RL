@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : d62d160c-bc35-c32c-6786-e39b8d6843e5
+============================================================
+
+[2026-05-21 20:12:00 UTC]  AI ASSISTANT : Hello! This is Anant. Do you have a quick minute?
+
+[2026-05-21 20:12:07 UTC]  CUSTOMER    : Okay.
+
+[2026-05-21 20:12:08 UTC]  AI ASSISTANT : We have Westin Residency, a really strong option on this corridor. Interested?
+
+[2026-05-21 20:12:10 UTC]  CUSTOMER    : Okay.
+
+[2026-05-21 20:12:16 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-21 20:12:19 UTC]  CUSTOMER    : Okay, sounds interesting. interesting.
+
+[2026-05-21 20:12:22 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-21 20:12:32 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-21 20:12:33 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-21 20:12:41 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-21 20:12:37 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-21 20:12:41 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-21 20:12:45 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-21 20:12:50 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-21 20:12:55 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-21 20:12:59 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-21 20:13:04 UTC]  AI ASSISTANT : Based on this, would you like a specialist to contact you with options?
+
+[2026-05-21 20:13:08 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-21 20:13:12 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

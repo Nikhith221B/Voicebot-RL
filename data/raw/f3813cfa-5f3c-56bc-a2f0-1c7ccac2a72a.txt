@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : f3813cfa-5f3c-56bc-a2f0-1c7ccac2a72a
+============================================================
+
+[2026-05-25 07:16:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-25 07:16:07 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 07:16:06 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-25 07:16:11 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-25 07:16:11 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-25 07:16:16 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-25 07:16:18 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 07:16:25 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-25 07:16:25 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-25 07:16:36 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-25 07:16:33 UTC]  AI ASSISTANT : Fair point, I get that a lot - tWhich location are you interested in?
+
+[2026-05-25 07:16:39 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-25 07:16:40 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-25 07:16:48 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-25 07:16:51 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-25 07:16:56 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-25 07:16:57 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-25 07:17:04 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-25 07:17:05 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

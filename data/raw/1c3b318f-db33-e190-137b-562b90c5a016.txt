@@ -1,0 +1,58 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 1c3b318f-db33-e190-137b-562b90c5a016
+============================================================
+
+[2026-05-29 17:30:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-29 17:30:04 UTC]  CUSTOMER    : Okay.
+
+[2026-05-29 17:30:10 UTC]  AI ASSISTANT : We have Royal Residences on Golf Course Road, a really strong option on this corridor. Interested?
+
+[2026-05-29 17:30:11 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 17:30:16 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 17:30:26 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-29 17:30:22 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 17:30:27 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-29 17:30:28 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 17:30:31 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-29 17:30:36 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 17:30:39 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-29 17:30:42 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 17:30:45 UTC]  CUSTOMER    : I'm not sure about about
+
+[2026-05-29 17:30:47 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-29 17:30:56 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-29 17:30:57 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 17:31:05 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-29 17:31:04 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-29 17:31:12 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-29 17:31:13 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-29 17:31:22 UTC]  CUSTOMER    : Okay.
+
+[2026-05-29 17:31:20 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-29 17:31:29 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-29 17:31:29 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (25 messages)
+============================================================

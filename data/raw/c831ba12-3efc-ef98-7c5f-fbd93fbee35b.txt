@@ -1,0 +1,30 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : c831ba12-3efc-ef98-7c5f-fbd93fbee35b
+============================================================
+
+[2026-05-26 04:52:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-26 04:52:05 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-26 04:52:07 UTC]  AI ASSISTANT : Hi Anant here - is thiWhat type of property are you looking for - apartment or villa?
+
+[2026-05-26 04:52:12 UTC]  CUSTOMER    : Everyone sells same thing.
+
+[2026-05-26 04:52:14 UTC]  AI ASSISTANT : What type of property are you lWhat type of property are you looking for - apartment or villa?
+
+[2026-05-26 04:52:19 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-26 04:52:24 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-26 04:52:25 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-26 04:52:28 UTC]  AI ASSISTANT : So the Sector 65 towers is a great option right now - would you like to know more?
+
+[2026-05-26 04:52:36 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-26 04:52:33 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (11 messages)
+============================================================

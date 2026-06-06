@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 241f85f0-dd12-3e2a-00d4-a2614d4bc292
+============================================================
+
+[2026-05-29 07:40:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-29 07:40:09 UTC]  CUSTOMER    : Okay.
+
+[2026-05-29 07:40:08 UTC]  AI ASSISTANT : We have Royal Residences on Golf Course Road, a really strong option on this corridor. Interested?
+
+[2026-05-29 07:40:12 UTC]  CUSTOMER    : Okay. Okay.
+
+[2026-05-29 07:40:13 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 07:40:19 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-29 07:40:24 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-29 07:40:28 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 07:40:34 UTC]  AI ASSISTANT : So Royal Residences on Golf Course Road is a great option right now - would you like to know more?
+
+[2026-05-29 07:40:43 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-29 07:40:43 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-29 07:40:46 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-29 07:40:50 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 07:40:58 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 07:40:59 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 07:41:02 UTC]  CUSTOMER    : Okay.
+
+[2026-05-29 07:41:03 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 07:41:07 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 07:41:10 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 07:41:19 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-29 07:41:17 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

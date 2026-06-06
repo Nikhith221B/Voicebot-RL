@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 75004242-7261-868a-c1a2-e8b63105cf72
+============================================================
+
+[2026-05-25 08:01:00 UTC]  AI ASSISTANT : Hello! This is Anant. Do you have a quick minute?
+
+[2026-05-25 08:01:11 UTC]  CUSTOMER    : Hello? Hello?
+
+[2026-05-25 08:01:07 UTC]  AI ASSISTANT : We have Westin Residency, a really strong option on this corridor. Interested?
+
+[2026-05-25 08:01:12 UTC]  CUSTOMER    : Who is this?
+
+[2026-05-25 08:01:16 UTC]  AI ASSISTANT : We have Westin Residency, a really stroAnd what's your budget range for this?
+
+[2026-05-25 08:01:24 UTC]  CUSTOMER    : Who is this?
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

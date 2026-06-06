@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 07c21bbe-4512-e6e7-7662-bbf8b23af9fc
+============================================================
+
+[2026-05-22 20:26:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-22 20:26:02 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 20:26:06 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-22 20:26:15 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-22 20:26:14 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 20:26:23 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-22 20:26:20 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 20:26:27 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-22 20:26:26 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-22 20:26:32 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-22 20:26:36 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 20:26:41 UTC]  CUSTOMER    : हाँ जी,
+
+[2026-05-22 20:26:47 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-22 20:26:56 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-22 20:26:55 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 20:27:06 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-22 20:27:02 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-22 20:27:05 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-22 20:27:11 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 20:27:21 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-22 20:27:19 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : e114393e-86ee-1aec-feb4-d17ed6da6802
+============================================================
+
+[2026-05-29 15:50:00 UTC]  AI ASSISTANT : Hello! This is Anant. Do you have a quick minute?
+
+[2026-05-29 15:50:02 UTC]  CUSTOMER    : ...
+
+[2026-05-29 15:50:08 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 15:50:13 UTC]  CUSTOMER    : Who is this?
+
+[2026-05-29 15:50:12 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 15:50:22 UTC]  CUSTOMER    : ...
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

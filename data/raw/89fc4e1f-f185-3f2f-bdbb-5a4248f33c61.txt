@@ -1,0 +1,58 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 89fc4e1f-f185-3f2f-bdbb-5a4248f33c61
+============================================================
+
+[2026-05-22 22:03:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-22 22:03:04 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-22 22:03:06 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-22 22:03:10 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 22:03:12 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-22 22:03:18 UTC]  CUSTOMER    : हाँ जी,
+
+[2026-05-22 22:03:16 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-22 22:03:20 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-22 22:03:24 UTC]  AI ASSISTANT : That's not really an issue, let's move on.
+
+[2026-05-22 22:03:26 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-22 22:03:31 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 22:03:36 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-22 22:03:42 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-22 22:03:52 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-22 22:03:48 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-22 22:03:56 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-22 22:03:57 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-22 22:04:04 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-22 22:04:02 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-22 22:04:05 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-22 22:04:06 UTC]  AI ASSISTANT : We have the Sector 65 towers, a really strong option on this corridor. Interested?
+
+[2026-05-22 22:04:12 UTC]  CUSTOMER    : हाँ बताइए।
+
+[2026-05-22 22:04:12 UTC]  AI ASSISTANT : Great - I can have someone get in touch with the details. Shall I?
+
+[2026-05-22 22:04:14 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-22 22:04:16 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (25 messages)
+============================================================

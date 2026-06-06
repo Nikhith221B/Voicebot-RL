@@ -1,0 +1,58 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 718fe335-6516-506a-aaa1-ff67301f0234
+============================================================
+
+[2026-05-23 16:04:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-23 16:04:07 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 16:04:07 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 16:04:13 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-23 16:04:14 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 16:04:18 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 16:04:24 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-23 16:04:35 UTC]  CUSTOMER    : Okay.
+
+[2026-05-23 16:04:31 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 16:04:36 UTC]  CUSTOMER    : Everyone sells sells the same same thing.
+
+[2026-05-23 16:04:37 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 16:04:43 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 16:04:46 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 16:04:50 UTC]  CUSTOMER    : Everyone sells the
+
+[2026-05-23 16:04:53 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-23 16:04:56 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-23 16:05:00 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 16:05:10 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-23 16:05:09 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 16:05:19 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-23 16:05:15 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 16:05:19 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-23 16:05:22 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-23 16:05:25 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-23 16:05:28 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (25 messages)
+============================================================

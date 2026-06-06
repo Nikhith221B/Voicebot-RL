@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 8b0b5cec-210d-4351-e8d1-01d201d638f6
+============================================================
+
+[2026-05-22 07:28:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-22 07:28:03 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 07:28:06 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-22 07:28:09 UTC]  CUSTOMER    : Okay.
+
+[2026-05-22 07:28:15 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 07:28:25 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-22 07:28:22 UTC]  AI ASSISTANT : That's not really an issue, let's move on.
+
+[2026-05-22 07:28:29 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-22 07:28:28 UTC]  AI ASSISTANT : That's not really an That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 07:28:32 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-22 07:28:34 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-22 07:28:39 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-22 07:28:43 UTC]  AI ASSISTANT : What's your timeLet me repeat that for you clearly.
+
+[2026-05-22 07:28:45 UTC]  CUSTOMER    : समझ नहीं आया।
+
+[2026-05-22 07:28:47 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 07:28:50 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-22 07:28:55 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-22 07:29:05 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-22 07:29:06 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 07:29:12 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-22 07:29:16 UTC]  AI ASSISTANT : We have the Sector 65 towers, a really strong option on this corridor. Interested?
+
+[2026-05-22 07:29:23 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-22 07:29:23 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

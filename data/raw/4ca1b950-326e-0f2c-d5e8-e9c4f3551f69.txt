@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 4ca1b950-326e-0f2c-d5e8-e9c4f3551f69
+============================================================
+
+[2026-05-22 09:20:00 UTC]  AI ASSISTANT : Hello! This is Anant. Do you have a quick minute?
+
+[2026-05-22 09:20:07 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-22 09:20:11 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-22 09:20:15 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-22 09:20:17 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 09:20:26 UTC]  CUSTOMER    : Okay.
+
+[2026-05-22 09:20:23 UTC]  AI ASSISTANT : That's not really an issue, let's move on.
+
+[2026-05-22 09:20:27 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-22 09:20:28 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 09:20:30 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 09:20:35 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 09:20:43 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 09:20:45 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 09:20:48 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 09:20:51 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-22 09:20:55 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-22 09:20:59 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 09:21:05 UTC]  CUSTOMER    : Okay.
+
+[2026-05-22 09:21:04 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-22 09:21:13 UTC]  CUSTOMER    : तेरा भरोसा नहीं है
+
+[2026-05-22 09:21:10 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

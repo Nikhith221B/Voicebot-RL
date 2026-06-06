@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : d187b634-ce23-e7ed-1847-607155ae978a
+============================================================
+
+[2026-05-20 12:45:00 UTC]  AI ASSISTANT : Hello! This is Arya. Do you have a quick minute?
+
+[2026-05-20 12:45:01 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-20 12:45:05 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-20 12:45:12 UTC]  CUSTOMER    : Okay.
+
+[2026-05-20 12:45:15 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-20 12:45:24 UTC]  CUSTOMER    : Everyone the the same thing.
+
+[2026-05-20 12:45:24 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-20 12:45:32 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-20 12:45:32 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-20 12:45:36 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-20 12:45:42 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-20 12:45:48 UTC]  CUSTOMER    : तेरा तेरा भरोसा नहीं है है मुझे।
+
+[2026-05-20 12:45:52 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-20 12:45:57 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-20 12:46:01 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-20 12:46:06 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-20 12:46:06 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-20 12:46:09 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-20 12:46:13 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-20 12:46:16 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-20 12:46:20 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

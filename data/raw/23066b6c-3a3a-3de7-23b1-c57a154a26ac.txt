@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 23066b6c-3a3a-3de7-23b1-c57a154a26ac
+============================================================
+
+[2026-05-25 13:55:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-25 13:55:04 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 13:55:10 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-25 13:55:12 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 13:55:15 UTC]  AI ASSISTANT : So DAMAC Islands is a great option right now - would you like to know more?
+
+[2026-05-25 13:55:23 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-25 13:55:24 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 13:55:33 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-25 13:55:30 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 13:55:35 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-25 13:55:40 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 13:55:43 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-25 13:55:46 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 13:55:52 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-25 13:55:54 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 13:55:57 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-25 13:56:02 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 13:56:05 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-25 13:56:07 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

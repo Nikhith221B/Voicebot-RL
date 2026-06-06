@@ -1,0 +1,62 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 03750ce5-b88d-372a-3796-1ce527c38603
+============================================================
+
+[2026-05-21 21:00:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-21 21:00:08 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-21 21:00:08 UTC]  AI ASSISTANT : So Royal Residences on Golf Course Road is a great option right now - would you like to know more?
+
+[2026-05-21 21:00:14 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-21 21:00:18 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-21 21:00:23 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-21 21:00:24 UTC]  AI ASSISTANT : Which location areWhich location are you interested in?
+
+[2026-05-21 21:00:35 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-21 21:00:31 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-21 21:00:42 UTC]  CUSTOMER    : हाँ जी,
+
+[2026-05-21 21:00:40 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-21 21:00:48 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-21 21:00:47 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-21 21:00:58 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-21 21:00:55 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-21 21:01:00 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-21 21:01:03 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-21 21:01:07 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-21 21:01:10 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-21 21:01:13 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-21 21:01:18 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-21 21:01:23 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-21 21:01:26 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-21 21:01:35 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-21 21:01:33 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-21 21:01:38 UTC]  CUSTOMER    : What is this meanwhile?
+
+[2026-05-21 21:01:43 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (27 messages)
+============================================================

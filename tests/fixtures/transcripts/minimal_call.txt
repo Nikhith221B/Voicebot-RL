@@ -1,0 +1,5 @@
+[2026-05-25 11:56:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+[2026-05-25 11:56:02 UTC]  CUSTOMER    : Yes, tell me.
+[2026-05-25 11:56:05 UTC]  AI ASSISTANT : And what's your budget range for this?
+[2026-05-25 11:56:08 UTC]  CUSTOMER    : Around 80 lakhs.
+[2026-05-25 11:56:11 UTC]  AI ASSISTANT : No problem at all. Have a nice day.

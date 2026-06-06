@@ -1,0 +1,42 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : f86af8dd-d6fb-0999-b6f3-0c02d22ad50c
+============================================================
+
+[2026-05-24 06:09:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-24 06:09:05 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-24 06:09:05 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-24 06:09:09 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-24 06:09:14 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-24 06:09:20 UTC]  CUSTOMER    : Okay, that interesting.
+
+[2026-05-24 06:09:21 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-24 06:09:26 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-24 06:09:29 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-24 06:09:35 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-24 06:09:38 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-24 06:09:48 UTC]  CUSTOMER    : Yes, tell
+
+[2026-05-24 06:09:46 UTC]  AI ASSISTANT : We have DAMAC Islands, a really strong option on this corridor. Interested?
+
+[2026-05-24 06:09:51 UTC]  CUSTOMER    : हाँ जी, बताइए। बताइए।
+
+[2026-05-24 06:09:55 UTC]  AI ASSISTANT : So DAMAC Islands is a great option riBased on this, would you like a specialist to contact you with options?
+
+[2026-05-24 06:10:01 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-24 06:10:03 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (17 messages)
+============================================================

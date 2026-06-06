@@ -1,0 +1,30 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 32dea90a-4f04-740e-39d4-af63d415f5ad
+============================================================
+
+[2026-05-28 21:49:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-28 21:49:06 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 21:49:07 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-28 21:49:13 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 21:49:12 UTC]  AI ASSISTANT : That's a fair concern, honestly. LAnd what's your budget range for this?
+
+[2026-05-28 21:49:23 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-28 21:49:23 UTC]  AI ASSISTANT : And what's your budAnd what's your budget range for this?
+
+[2026-05-28 21:49:33 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-28 21:49:30 UTC]  AI ASSISTANT : And what's your budNo worries - if you're not interested right now, that's fine. Have a nice day.
+
+[2026-05-28 21:49:40 UTC]  CUSTOMER    : Okay.
+
+[2026-05-28 21:49:40 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (11 messages)
+============================================================

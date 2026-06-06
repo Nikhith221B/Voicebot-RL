@@ -1,0 +1,62 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 954e727a-1fec-90a5-b41b-ff39101cdd75
+============================================================
+
+[2026-05-26 21:58:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-26 21:58:04 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-26 21:58:08 UTC]  AI ASSISTANT : So Royal Residences on Golf Course Road is a great option right now - would you like to know more?
+
+[2026-05-26 21:58:10 UTC]  CUSTOMER    : Everyone sells same thing.
+
+[2026-05-26 21:58:14 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-26 21:58:22 UTC]  CUSTOMER    : Can you explain that again?
+
+[2026-05-26 21:58:20 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-26 21:58:30 UTC]  CUSTOMER    : What is this meanwhile?
+
+[2026-05-26 21:58:29 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-26 21:58:37 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-26 21:58:39 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-26 21:58:43 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-26 21:58:46 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one peFair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-26 21:58:50 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-26 21:58:56 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-26 21:58:59 UTC]  CUSTOMER    : But how are are you different from others?
+
+[2026-05-26 21:59:02 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-26 21:59:08 UTC]  CUSTOMER    : समझ में नहीं आया।
+
+[2026-05-26 21:59:09 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-26 21:59:14 UTC]  CUSTOMER    : What is this meanwhile?
+
+[2026-05-26 21:59:15 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-26 21:59:21 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-26 21:59:20 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-26 21:59:31 UTC]  CUSTOMER    : समझ में नहीं आया।
+
+[2026-05-26 21:59:27 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-26 21:59:37 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-26 21:59:36 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (27 messages)
+============================================================

@@ -1,0 +1,38 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : fb016e2a-70f8-605c-610e-7123f3fb5907
+============================================================
+
+[2026-05-20 07:59:00 UTC]  AI ASSISTANT : Hello! This is Anant. Do you have a quick minute?
+
+[2026-05-20 07:59:07 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-20 07:59:06 UTC]  AI ASSISTANT : We have Royal Residences on Golf Course Road, a really strong option on this corridor. Interested?
+
+[2026-05-20 07:59:17 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-20 07:59:17 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-20 07:59:24 UTC]  CUSTOMER    : समझ में नहीं आया।
+
+[2026-05-20 07:59:24 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-20 07:59:31 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-20 07:59:30 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-20 07:59:36 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-20 07:59:40 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-20 07:59:48 UTC]  CUSTOMER    : What is is this meanwhile?
+
+[2026-05-20 07:59:49 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-20 07:59:53 UTC]  CUSTOMER    : What is this meanwhile?
+
+[2026-05-20 07:59:56 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (15 messages)
+============================================================

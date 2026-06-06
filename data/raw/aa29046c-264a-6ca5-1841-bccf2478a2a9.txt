@@ -1,0 +1,62 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : aa29046c-264a-6ca5-1841-bccf2478a2a9
+============================================================
+
+[2026-05-21 15:53:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-21 15:53:07 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-21 15:53:08 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-21 15:53:13 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-21 15:53:17 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-21 15:53:25 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-21 15:53:24 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-21 15:53:28 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-21 15:53:30 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-21 15:53:33 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-21 15:53:40 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-21 15:53:50 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-21 15:53:51 UTC]  AI ASSISTANT : That's not really an issue, let's move on.
+
+[2026-05-21 15:53:58 UTC]  CUSTOMER    : I'm not sure this.
+
+[2026-05-21 15:53:58 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-21 15:54:09 UTC]  CUSTOMER    : Okay.
+
+[2026-05-21 15:54:08 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-21 15:54:14 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-21 15:54:14 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-21 15:54:18 UTC]  CUSTOMER    : Yes, tell
+
+[2026-05-21 15:54:21 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-21 15:54:27 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-21 15:54:29 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-21 15:54:38 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-21 15:54:39 UTC]  AI ASSISTANT : We have the Sector 65 towers, a really strong option on this corridor. Interested?
+
+[2026-05-21 15:54:44 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-21 15:54:46 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (27 messages)
+============================================================

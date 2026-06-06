@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 8e76369c-5ce8-ba89-2b28-0e1e33d0bbf2
+============================================================
+
+[2026-05-27 16:24:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-27 16:24:07 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-27 16:24:07 UTC]  AI ASSISTANT : We have DAMAC Islands, a really strong option on this corridor. Interested?
+
+[2026-05-27 16:24:15 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-27 16:24:12 UTC]  AI ASSISTANT : We have DAMAC Islands, a really stronWhich location are you interested in?
+
+[2026-05-27 16:24:23 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-27 16:24:21 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-27 16:24:27 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-27 16:24:27 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-27 16:24:31 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-27 16:24:36 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-27 16:24:45 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-27 16:24:46 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-27 16:24:52 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-27 16:24:54 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-27 16:25:03 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-27 16:25:01 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-27 16:25:07 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-27 16:25:07 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-27 16:25:13 UTC]  CUSTOMER    : Yes, tell tell me.
+
+[2026-05-27 16:25:16 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

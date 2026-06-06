@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : e190a639-4f08-fc16-a956-0975a0fcd621
+============================================================
+
+[2026-05-23 07:20:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-23 07:20:03 UTC]  CUSTOMER    : हाँ। हाँ।
+
+[2026-05-23 07:20:08 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-23 07:20:14 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 07:20:16 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-23 07:20:18 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-23 07:20:24 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 07:20:35 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-23 07:20:35 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 07:20:42 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-23 07:20:40 UTC]  AI ASSISTANT : So the Sector 65 towers is a great option right now - would you like to know more?
+
+[2026-05-23 07:20:48 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-23 07:20:48 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 07:20:58 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 07:20:58 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 07:21:06 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-23 07:21:08 UTC]  AI ASSISTANT : Great - I can have someone get in touch with the details. Shall I?
+
+[2026-05-23 07:21:18 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-23 07:21:18 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

@@ -1,0 +1,66 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 82f980e6-4249-6461-3318-f687a2f06154
+============================================================
+
+[2026-05-25 23:20:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-25 23:20:06 UTC]  CUSTOMER    : Okay.
+
+[2026-05-25 23:20:08 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-25 23:20:16 UTC]  CUSTOMER    : Okay.
+
+[2026-05-25 23:20:14 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-25 23:20:17 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-25 23:20:20 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-25 23:20:24 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-25 23:20:29 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 23:20:32 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-25 23:20:35 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-25 23:20:44 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-25 23:20:42 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 23:20:48 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-25 23:20:47 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-25 23:20:51 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 23:20:55 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-25 23:21:02 UTC]  CUSTOMER    : I'm not sure this.
+
+[2026-05-25 23:21:02 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-25 23:21:07 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-25 23:21:08 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 23:21:18 UTC]  CUSTOMER    : I'm sure about this.
+
+[2026-05-25 23:21:16 UTC]  AI ASSISTANT : Which location areFair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-25 23:21:21 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-25 23:21:23 UTC]  AI ASSISTANT : So DAMAC Islands is a great option right now - would you like to know more?
+
+[2026-05-25 23:21:29 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-25 23:21:32 UTC]  AI ASSISTANT : Great - I can have someone get in touch with the details. Shall I?
+
+[2026-05-25 23:21:37 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-25 23:21:42 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (29 messages)
+============================================================

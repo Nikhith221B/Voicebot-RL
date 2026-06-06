@@ -1,0 +1,38 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 6589f8a0-7f09-f75c-705a-dd6a8c0ce11b
+============================================================
+
+[2026-05-29 19:26:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-29 19:26:06 UTC]  CUSTOMER    : Tomorrow morning, after 10.
+
+[2026-05-29 19:26:09 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 19:26:16 UTC]  CUSTOMER    : Tomorrow morning, after 10.
+
+[2026-05-29 19:26:18 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 19:26:22 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-29 19:26:25 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 19:26:32 UTC]  CUSTOMER    : What is this meanwhile?
+
+[2026-05-29 19:26:34 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 19:26:37 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-29 19:26:42 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-29 19:26:51 UTC]  CUSTOMER    : समझ में नहीं आया।
+
+[2026-05-29 19:26:50 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-29 19:26:55 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-29 19:26:58 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (15 messages)
+============================================================

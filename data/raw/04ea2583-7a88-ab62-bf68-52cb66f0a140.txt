@@ -1,0 +1,26 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 04ea2583-7a88-ab62-bf68-52cb66f0a140
+============================================================
+
+[2026-05-21 15:28:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-21 15:28:09 UTC]  CUSTOMER    : Okay.
+
+[2026-05-21 15:28:07 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-21 15:28:13 UTC]  CUSTOMER    : Everyone sells the same
+
+[2026-05-21 15:28:14 UTC]  AI ASSISTANT : We have DAMAC Islands, a really strong option on this corridor. Interested?
+
+[2026-05-21 15:28:23 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-21 15:28:20 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-21 15:28:23 UTC]  CUSTOMER    : समझ में नहीं आया।
+
+[2026-05-21 15:28:26 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (9 messages)
+============================================================

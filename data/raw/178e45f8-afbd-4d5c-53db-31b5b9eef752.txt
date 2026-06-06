@@ -1,0 +1,26 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 178e45f8-afbd-4d5c-53db-31b5b9eef752
+============================================================
+
+[2026-05-29 08:12:00 UTC]  AI ASSISTANT : Hello! This is Anant. Do you have a quick minute?
+
+[2026-05-29 08:12:06 UTC]  CUSTOMER    : अभी टाइम है।
+
+[2026-05-29 08:12:07 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 08:12:18 UTC]  CUSTOMER    : Not now, call me later.
+
+[2026-05-29 08:12:15 UTC]  AI ASSISTANT : And what's your budAnd what's your budget range for this?
+
+[2026-05-29 08:12:19 UTC]  CUSTOMER    : Not now, call me later.
+
+[2026-05-29 08:12:25 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 08:12:32 UTC]  CUSTOMER    : Tomorrow morning, after 10.
+
+[2026-05-29 08:12:33 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (9 messages)
+============================================================

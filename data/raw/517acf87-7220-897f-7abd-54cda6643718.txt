@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 517acf87-7220-897f-7abd-54cda6643718
+============================================================
+
+[2026-05-29 22:07:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-29 22:07:05 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-29 22:07:08 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-29 22:07:14 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 22:07:19 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-29 22:07:24 UTC]  CUSTOMER    : Okay, that interesting.
+
+[2026-05-29 22:07:26 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-29 22:07:28 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-29 22:07:32 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-29 22:07:39 UTC]  CUSTOMER    : But how are different from others?
+
+[2026-05-29 22:07:38 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-29 22:07:48 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-29 22:07:46 UTC]  AI ASSISTANT : We have Royal Residences on Golf Course Road, a really strong option on this corridor. Interested?
+
+[2026-05-29 22:07:50 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-29 22:07:53 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-29 22:07:57 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-29 22:08:03 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-29 22:08:05 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-29 22:08:08 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : b418c1d1-d49c-9ce5-3c43-ad202002e27e
+============================================================
+
+[2026-05-28 05:38:00 UTC]  AI ASSISTANT : Hello! This is Arya. Do you have a quick minute?
+
+[2026-05-28 05:38:04 UTC]  CUSTOMER    : Hello? Hello?
+
+[2026-05-28 05:38:10 UTC]  AI ASSISTANT : We have Westin Residency, a really strong option on this corridor. Interested?
+
+[2026-05-28 05:38:14 UTC]  CUSTOMER    : Hello?
+
+[2026-05-28 05:38:17 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-28 05:38:26 UTC]  CUSTOMER    : Who is this?
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

@@ -1,0 +1,30 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 01e9d1d8-0e42-f6d8-adf7-f79cf616d9cf
+============================================================
+
+[2026-05-26 14:03:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-26 14:03:06 UTC]  CUSTOMER    : Tomorrow morning, after 10.
+
+[2026-05-26 14:03:08 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-26 14:03:14 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-26 14:03:17 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-26 14:03:28 UTC]  CUSTOMER    : Not now, call me later.
+
+[2026-05-26 14:03:27 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-26 14:03:35 UTC]  CUSTOMER    : अभी टाइम नहीं है।
+
+[2026-05-26 14:03:38 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-26 14:03:47 UTC]  CUSTOMER    : Not now, call me later.
+
+[2026-05-26 14:03:44 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (11 messages)
+============================================================

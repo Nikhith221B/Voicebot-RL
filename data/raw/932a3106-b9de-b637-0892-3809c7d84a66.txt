@@ -1,0 +1,42 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 932a3106-b9de-b637-0892-3809c7d84a66
+============================================================
+
+[2026-05-24 13:06:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-24 13:06:03 UTC]  CUSTOMER    : Okay. Okay.
+
+[2026-05-24 13:06:04 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-24 13:06:09 UTC]  CUSTOMER    : Okay.
+
+[2026-05-24 13:06:13 UTC]  AI ASSISTANT : We have Westin Residency, a really strong option on this corridor. Interested?
+
+[2026-05-24 13:06:23 UTC]  CUSTOMER    : go on.
+
+[2026-05-24 13:06:22 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-24 13:06:25 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-24 13:06:30 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-24 13:06:36 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-24 13:06:37 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-24 13:06:44 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-24 13:06:44 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-24 13:06:50 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-24 13:06:51 UTC]  AI ASSISTANT : Based on this, would you like a specialist to contact you with options?
+
+[2026-05-24 13:06:55 UTC]  CUSTOMER    : हाँ जी, जी, बताइए।
+
+[2026-05-24 13:06:59 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (17 messages)
+============================================================

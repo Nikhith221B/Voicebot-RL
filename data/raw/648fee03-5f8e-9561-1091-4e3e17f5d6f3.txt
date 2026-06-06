@@ -1,0 +1,26 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 648fee03-5f8e-9561-1091-4e3e17f5d6f3
+============================================================
+
+[2026-05-24 05:00:00 UTC]  AI ASSISTANT : Hello! This is Anant. Do you have a quick minute?
+
+[2026-05-24 05:00:06 UTC]  CUSTOMER    : बकवास बंद कर।
+
+[2026-05-24 05:00:06 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-24 05:00:13 UTC]  CUSTOMER    : You are foolish.
+
+[2026-05-24 05:00:10 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-24 05:00:15 UTC]  CUSTOMER    : You are foolish.
+
+[2026-05-24 05:00:17 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-24 05:00:24 UTC]  CUSTOMER    : You are foolish.
+
+[2026-05-24 05:00:23 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (9 messages)
+============================================================

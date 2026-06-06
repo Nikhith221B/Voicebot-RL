@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : e28f972a-6367-fbb3-7e45-bd0e32078f18
+============================================================
+
+[2026-05-26 08:17:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-26 08:17:05 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-26 08:17:09 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-26 08:17:19 UTC]  CUSTOMER    : Okay.
+
+[2026-05-26 08:17:19 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-26 08:17:29 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-26 08:17:29 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-26 08:17:37 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-26 08:17:39 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-26 08:17:47 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-26 08:17:47 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-26 08:17:53 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-26 08:17:51 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-26 08:17:59 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-26 08:18:01 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 08:18:08 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-26 08:18:11 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-26 08:18:21 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-26 08:18:19 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-26 08:18:26 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-26 08:18:25 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-26 08:18:27 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-26 08:18:31 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

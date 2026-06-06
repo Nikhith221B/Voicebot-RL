@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : c1b0133e-fc0a-2d96-b599-89e45f932f23
+============================================================
+
+[2026-05-26 20:15:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-26 20:15:08 UTC]  CUSTOMER    : ...
+
+[2026-05-26 20:15:05 UTC]  AI ASSISTANT : So DAMAC Islands is a great option right now - would you like to know more?
+
+[2026-05-26 20:15:14 UTC]  CUSTOMER    : ...
+
+[2026-05-26 20:15:14 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-26 20:15:23 UTC]  CUSTOMER    : ...
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

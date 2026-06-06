@@ -1,0 +1,26 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : a92f0ad2-7f1e-fadd-0291-d3ca0693ebb6
+============================================================
+
+[2026-05-29 19:51:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-29 19:51:09 UTC]  CUSTOMER    : बकवास बंद कर।
+
+[2026-05-29 19:51:10 UTC]  AI ASSISTANT : So DAMAC Islands is a great option right now - would you like to know more?
+
+[2026-05-29 19:51:16 UTC]  CUSTOMER    : बकवास बंद कर।
+
+[2026-05-29 19:51:14 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-29 19:51:17 UTC]  CUSTOMER    : बकवास बंद कर।
+
+[2026-05-29 19:51:23 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 19:51:30 UTC]  CUSTOMER    : You are foolish.
+
+[2026-05-29 19:51:34 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (9 messages)
+============================================================

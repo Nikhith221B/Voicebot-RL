@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : bb5a2da2-d2f2-2709-60f4-886b836cc50a
+============================================================
+
+[2026-05-28 23:04:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-28 23:04:03 UTC]  CUSTOMER    : ...
+
+[2026-05-28 23:04:07 UTC]  AI ASSISTANT : Hello! This is Riya. Do And what's your budget range for this?
+
+[2026-05-28 23:04:16 UTC]  CUSTOMER    : Hello? Hello?
+
+[2026-05-28 23:04:15 UTC]  AI ASSISTANT : That's not really an issue, let's move on.
+
+[2026-05-28 23:04:19 UTC]  CUSTOMER    : Who is this?
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

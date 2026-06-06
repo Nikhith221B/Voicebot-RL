@@ -1,0 +1,26 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 4fdf9102-1066-c0c3-4507-acd3d31f0e44
+============================================================
+
+[2026-05-27 14:17:00 UTC]  AI ASSISTANT : Hello! This is Rohan. Do you have a quick minute?
+
+[2026-05-27 14:17:10 UTC]  CUSTOMER    : You are foolish.
+
+[2026-05-27 14:17:09 UTC]  AI ASSISTANT : So the Sector 65 towers is a great option right now - would you like to know more?
+
+[2026-05-27 14:17:17 UTC]  CUSTOMER    : You are are foolish.
+
+[2026-05-27 14:17:14 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-27 14:17:19 UTC]  CUSTOMER    : You foolish.
+
+[2026-05-27 14:17:19 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-27 14:17:23 UTC]  CUSTOMER    : बकवास बंद
+
+[2026-05-27 14:17:29 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (9 messages)
+============================================================

@@ -1,0 +1,42 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : f61ae795-783e-cad5-9a46-814fb5444534
+============================================================
+
+[2026-05-27 04:38:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-27 04:38:11 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 04:38:11 UTC]  AI ASSISTANT : Hi Arya here - is thiWhat type of property are you looking for - apartment or villa?
+
+[2026-05-27 04:38:17 UTC]  CUSTOMER    : Everyone Everyone sells same thing.
+
+[2026-05-27 04:38:22 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-27 04:38:33 UTC]  CUSTOMER    : तेरा भरोसा नहीं मुझे।
+
+[2026-05-27 04:38:33 UTC]  AI ASSISTANT : What type of property are you lYou filled out a form about property options, so I wanted to check in.
+
+[2026-05-27 04:38:40 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-27 04:38:42 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-27 04:38:45 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-27 04:38:49 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 04:38:55 UTC]  CUSTOMER    : तेरा भरोसा भरोसा नहीं है मुझे।
+
+[2026-05-27 04:38:55 UTC]  AI ASSISTANT : And what's your budSo Westin Residency is a great option right now - would you like to know more?
+
+[2026-05-27 04:39:01 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 04:38:59 UTC]  AI ASSISTANT : We have Westin Residency, a really stroBased on this, would you like a specialist to contact you with options?
+
+[2026-05-27 04:39:06 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-27 04:39:06 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (17 messages)
+============================================================

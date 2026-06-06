@@ -1,0 +1,30 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : f5120ac3-49d4-433a-fbc4-a5bcc59cd925
+============================================================
+
+[2026-05-28 03:46:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-28 03:46:03 UTC]  CUSTOMER    : Okay.
+
+[2026-05-28 03:46:05 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-28 03:46:13 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-28 03:46:16 UTC]  AI ASSISTANT : And what's your budWe have the Sector 65 towers, a really strong option on this corridor. Interested?
+
+[2026-05-28 03:46:20 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 03:46:24 UTC]  AI ASSISTANT : So the Sector 65 towers is a great optionAnd what's your budget range for this?
+
+[2026-05-28 03:46:30 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-28 03:46:32 UTC]  AI ASSISTANT : Understood. I'll leave it here then. Have a nice day.
+
+[2026-05-28 03:46:41 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-28 03:46:40 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (11 messages)
+============================================================

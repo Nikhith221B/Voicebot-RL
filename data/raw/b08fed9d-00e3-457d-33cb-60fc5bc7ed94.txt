@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : b08fed9d-00e3-457d-33cb-60fc5bc7ed94
+============================================================
+
+[2026-05-24 03:35:00 UTC]  AI ASSISTANT : Hello! This is Rohan. Do you have a quick minute?
+
+[2026-05-24 03:35:04 UTC]  CUSTOMER    : ...
+
+[2026-05-24 03:35:09 UTC]  AI ASSISTANT : Hello! This is Rohan. DoWhat type of property are you looking for - apartment or villa?
+
+[2026-05-24 03:35:14 UTC]  CUSTOMER    : ...
+
+[2026-05-24 03:35:17 UTC]  AI ASSISTANT : What type of property are you lWhat type of property are you looking for - apartment or villa?
+
+[2026-05-24 03:35:21 UTC]  CUSTOMER    : ...
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

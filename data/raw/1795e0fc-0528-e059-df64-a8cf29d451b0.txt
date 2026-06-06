@@ -1,0 +1,58 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 1795e0fc-0528-e059-df64-a8cf29d451b0
+============================================================
+
+[2026-05-23 16:04:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-23 16:04:03 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 16:04:09 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 16:04:14 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-23 16:04:15 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 16:04:25 UTC]  CUSTOMER    : Okay.
+
+[2026-05-23 16:04:22 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 16:04:31 UTC]  CUSTOMER    : I'm sure about
+
+[2026-05-23 16:04:31 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 16:04:33 UTC]  CUSTOMER    : Okay.
+
+[2026-05-23 16:04:39 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 16:04:43 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-23 16:04:47 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 16:04:51 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 16:04:56 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 16:05:00 UTC]  CUSTOMER    : But how are you different from from others?
+
+[2026-05-23 16:05:06 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 16:05:13 UTC]  CUSTOMER    : हाँ। हाँ।
+
+[2026-05-23 16:05:14 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 16:05:24 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-23 16:05:21 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 16:05:31 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 16:05:29 UTC]  AI ASSISTANT : Totally fine, I'll call you back at a better time. When suits you?
+
+[2026-05-23 16:05:36 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 16:05:33 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (25 messages)
+============================================================

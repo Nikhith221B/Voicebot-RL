@@ -1,0 +1,42 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : ce5b7d21-0862-7adb-21e6-afcf26bffa59
+============================================================
+
+[2026-05-29 13:25:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-29 13:25:06 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-29 13:25:11 UTC]  AI ASSISTANT : We have DAMAC Islands, a really strong option on this corridor. Interested?
+
+[2026-05-29 13:25:20 UTC]  CUSTOMER    : But how you different from
+
+[2026-05-29 13:25:22 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 13:25:29 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-29 13:25:29 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-29 13:25:35 UTC]  CUSTOMER    : समझ में नहीं आया।
+
+[2026-05-29 13:25:33 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-29 13:25:40 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-29 13:25:41 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 13:25:46 UTC]  CUSTOMER    : समझ में आया।
+
+[2026-05-29 13:25:46 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-29 13:25:54 UTC]  CUSTOMER    : समझ में नहीं आया।
+
+[2026-05-29 13:25:52 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 13:26:03 UTC]  CUSTOMER    : What is this meanwhile?
+
+[2026-05-29 13:26:01 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (17 messages)
+============================================================

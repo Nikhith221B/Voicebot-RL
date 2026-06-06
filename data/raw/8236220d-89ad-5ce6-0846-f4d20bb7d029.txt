@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 8236220d-89ad-5ce6-0846-f4d20bb7d029
+============================================================
+
+[2026-05-25 12:52:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-25 12:52:03 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 12:52:08 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-25 12:52:14 UTC]  CUSTOMER    : I'm not sure about
+
+[2026-05-25 12:52:12 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 12:52:16 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-25 12:52:18 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-25 12:52:26 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-25 12:52:25 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 12:52:32 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-25 12:52:33 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-25 12:52:38 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-25 12:52:42 UTC]  AI ASSISTANT : What type of property are you lSo the Sector 65 towers is a great option right now - would you like to know more?
+
+[2026-05-25 12:52:51 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-25 12:52:49 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 12:52:57 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-25 12:52:56 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-25 12:52:59 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-25 12:53:02 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 12:53:06 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-25 12:53:10 UTC]  AI ASSISTANT : Based on this, would you like a specialist to contact you with options?
+
+[2026-05-25 12:53:14 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-25 12:53:18 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 1536b08a-fe43-96bd-5066-1b14b8793629
+============================================================
+
+[2026-05-29 07:58:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-29 07:58:05 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 07:58:10 UTC]  AI ASSISTANT : So the Sector 65 towers is a great option right now - would you like to know more?
+
+[2026-05-29 07:58:16 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 07:58:17 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 07:58:24 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 07:58:22 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-29 07:58:30 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 07:58:27 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-29 07:58:34 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-29 07:58:35 UTC]  AI ASSISTANT : Which location areAnd what's your budget range for this?
+
+[2026-05-29 07:58:41 UTC]  CUSTOMER    : Okay.
+
+[2026-05-29 07:58:39 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-29 07:58:42 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-29 07:58:45 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 07:58:49 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-29 07:58:49 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 07:58:58 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-29 07:58:59 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 07:59:02 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-29 07:59:06 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

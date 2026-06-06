@@ -1,0 +1,62 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 0cf1325d-8353-9a30-4dab-65c56579c2d5
+============================================================
+
+[2026-05-25 11:56:00 UTC]  AI ASSISTANT : Hello! This is Rohan. Do you have a quick minute?
+
+[2026-05-25 11:56:02 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-25 11:56:07 UTC]  AI ASSISTANT : So Royal Residences on Golf Course Road is a great option right now - would you like to know more?
+
+[2026-05-25 11:56:17 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 11:56:15 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 11:56:17 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-25 11:56:19 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-25 11:56:24 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-25 11:56:26 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 11:56:37 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-25 11:56:35 UTC]  AI ASSISTANT : Which location areSure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-25 11:56:40 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-25 11:56:43 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-25 11:56:46 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 11:56:47 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 11:56:53 UTC]  CUSTOMER    : I'm not sure this.
+
+[2026-05-25 11:56:56 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-25 11:57:03 UTC]  CUSTOMER    : Okay.
+
+[2026-05-25 11:57:03 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 11:57:11 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-25 11:57:10 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 11:57:19 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-25 11:57:16 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-25 11:57:21 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-25 11:57:26 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-25 11:57:28 UTC]  CUSTOMER    : I'm not about this.
+
+[2026-05-25 11:57:34 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (27 messages)
+============================================================

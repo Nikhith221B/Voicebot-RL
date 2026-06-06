@@ -1,0 +1,58 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : a2bec30c-6897-96d4-1e62-b1fee70cca24
+============================================================
+
+[2026-05-24 23:00:00 UTC]  AI ASSISTANT : Hello! This is Rohan. Do you have a quick minute?
+
+[2026-05-24 23:00:05 UTC]  CUSTOMER    : Okay.
+
+[2026-05-24 23:00:08 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-24 23:00:10 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-24 23:00:15 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-24 23:00:22 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-24 23:00:24 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-24 23:00:29 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-24 23:00:34 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-24 23:00:37 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-24 23:00:41 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-24 23:00:47 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-24 23:00:48 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-24 23:00:55 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-24 23:00:54 UTC]  AI ASSISTANT : So the Sector 65 towers is a great option right now - would you like to know more?
+
+[2026-05-24 23:01:03 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-24 23:01:05 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-24 23:01:09 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-24 23:01:14 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-24 23:01:22 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-24 23:01:21 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-24 23:01:28 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-24 23:01:25 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-24 23:01:31 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-24 23:01:32 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (25 messages)
+============================================================

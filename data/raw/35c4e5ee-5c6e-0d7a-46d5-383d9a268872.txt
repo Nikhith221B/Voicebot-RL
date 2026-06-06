@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 35c4e5ee-5c6e-0d7a-46d5-383d9a268872
+============================================================
+
+[2026-05-27 06:01:00 UTC]  AI ASSISTANT : Hello! This is Rohan. Do you have a quick minute?
+
+[2026-05-27 06:01:03 UTC]  CUSTOMER    : Who is this?
+
+[2026-05-27 06:01:07 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-27 06:01:17 UTC]  CUSTOMER    : Hello? Hello?
+
+[2026-05-27 06:01:15 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 06:01:25 UTC]  CUSTOMER    : ...
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

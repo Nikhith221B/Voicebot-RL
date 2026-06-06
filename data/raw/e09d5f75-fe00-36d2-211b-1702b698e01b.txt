@@ -1,0 +1,58 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : e09d5f75-fe00-36d2-211b-1702b698e01b
+============================================================
+
+[2026-05-20 17:41:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-20 17:41:01 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-20 17:41:06 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-20 17:41:11 UTC]  CUSTOMER    : Okay.
+
+[2026-05-20 17:41:14 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-20 17:41:23 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-20 17:41:23 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-20 17:41:28 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-20 17:41:33 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-20 17:41:42 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-20 17:41:44 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-20 17:41:54 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-20 17:41:54 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-20 17:42:03 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-20 17:42:04 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-20 17:42:08 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-20 17:42:08 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-20 17:42:15 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-20 17:42:14 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-20 17:42:18 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-20 17:42:22 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-20 17:42:30 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-20 17:42:32 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-20 17:42:36 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-20 17:42:41 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (25 messages)
+============================================================

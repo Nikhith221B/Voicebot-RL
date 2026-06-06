@@ -1,0 +1,30 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : f226602d-4549-d9d9-3fbd-29c8811917e3
+============================================================
+
+[2026-05-25 08:28:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-25 08:28:10 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 08:28:08 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 08:28:11 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-25 08:28:16 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-25 08:28:20 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-25 08:28:23 UTC]  AI ASSISTANT : So Westin Residency is a great option right now - would you like to know more?
+
+[2026-05-25 08:28:30 UTC]  CUSTOMER    : हाँ। हाँ।
+
+[2026-05-25 08:28:29 UTC]  AI ASSISTANT : Based on this, would you like a specialist to contact you with options?
+
+[2026-05-25 08:28:33 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-25 08:28:37 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (11 messages)
+============================================================

@@ -1,0 +1,38 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : fa0ccf5f-f8bc-e173-1282-3bcef37d5810
+============================================================
+
+[2026-05-29 21:53:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-29 21:53:03 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-29 21:53:10 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-29 21:53:19 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-29 21:53:21 UTC]  AI ASSISTANT : We have Royal Residences on Golf Course Road, a really strong option on this corridor. Interested?
+
+[2026-05-29 21:53:23 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-29 21:53:29 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 21:53:36 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-29 21:53:40 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 21:53:46 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-29 21:53:48 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 21:53:54 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-29 21:53:57 UTC]  AI ASSISTANT : Based on this, would you like a specialist to contact you with options?
+
+[2026-05-29 21:54:08 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-29 21:54:08 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (15 messages)
+============================================================

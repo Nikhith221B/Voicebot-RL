@@ -1,0 +1,26 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 0bd5ff22-d49c-9e91-86c6-d8261ce7abac
+============================================================
+
+[2026-05-23 05:35:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-23 05:35:03 UTC]  CUSTOMER    : अभी टाइम नहीं
+
+[2026-05-23 05:35:08 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-23 05:35:13 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 05:35:14 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 05:35:24 UTC]  CUSTOMER    : Not now, call me later.
+
+[2026-05-23 05:35:21 UTC]  AI ASSISTANT : No worries - when's a better time? I'll set a reminder to call back.
+
+[2026-05-23 05:35:26 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-23 05:35:28 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (9 messages)
+============================================================

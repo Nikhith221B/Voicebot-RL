@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 2851f099-17ed-4263-ccaa-2320b51429de
+============================================================
+
+[2026-05-27 22:30:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-27 22:30:01 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 22:30:06 UTC]  AI ASSISTANT : No, no, we're completely different from the others.
+
+[2026-05-27 22:30:15 UTC]  CUSTOMER    : But how how are you different from others?
+
+[2026-05-27 22:30:17 UTC]  AI ASSISTANT : We have the Sector 65 towers, a really strong option on this corridor. Interested?
+
+[2026-05-27 22:30:25 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 22:30:26 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-27 22:30:31 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-27 22:30:32 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-27 22:30:36 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-27 22:30:40 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 22:30:43 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-27 22:30:49 UTC]  AI ASSISTANT : And what's your budWhat's your timeline for buying?
+
+[2026-05-27 22:30:59 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-27 22:30:59 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 22:31:09 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-27 22:31:07 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 22:31:14 UTC]  CUSTOMER    : Yes,
+
+[2026-05-27 22:31:14 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-27 22:31:20 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-27 22:31:20 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 22:31:31 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-27 22:31:31 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

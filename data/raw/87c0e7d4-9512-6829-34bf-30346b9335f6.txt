@@ -1,0 +1,38 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 87c0e7d4-9512-6829-34bf-30346b9335f6
+============================================================
+
+[2026-05-20 01:41:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-20 01:41:02 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-20 01:41:04 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-20 01:41:14 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-20 01:41:12 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-20 01:41:20 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-20 01:41:20 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-20 01:41:28 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-20 01:41:31 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-20 01:41:33 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-20 01:41:39 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-20 01:41:42 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-20 01:41:44 UTC]  AI ASSISTANT : Totally fine, I'll call you back at a better time. When suits you?
+
+[2026-05-20 01:41:54 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-20 01:41:54 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (15 messages)
+============================================================

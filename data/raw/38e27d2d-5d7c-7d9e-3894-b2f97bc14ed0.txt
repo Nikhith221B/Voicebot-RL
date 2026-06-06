@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 38e27d2d-5d7c-7d9e-3894-b2f97bc14ed0
+============================================================
+
+[2026-05-27 17:31:00 UTC]  AI ASSISTANT : Hello! This is Rohan. Do you have a quick minute?
+
+[2026-05-27 17:31:04 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 17:31:06 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-27 17:31:09 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 17:31:13 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 17:31:20 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-27 17:31:17 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 17:31:24 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-27 17:31:21 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 17:31:29 UTC]  CUSTOMER    : तेरा भरोसा नहीं है है मुझे।
+
+[2026-05-27 17:31:27 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 17:31:33 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-27 17:31:33 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-27 17:31:37 UTC]  CUSTOMER    : how are are you different from others?
+
+[2026-05-27 17:31:43 UTC]  AI ASSISTANT : What type of property are you lFair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 17:31:50 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-27 17:31:52 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-27 17:31:54 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-27 17:32:01 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 17:32:08 UTC]  CUSTOMER    : Yes, tell me. me.
+
+[2026-05-27 17:32:08 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 17:32:17 UTC]  CUSTOMER    : Everyone sells the same thing. thing.
+
+[2026-05-27 17:32:15 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

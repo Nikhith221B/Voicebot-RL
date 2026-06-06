@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : ae1789a2-45c6-1dcd-c77f-3b9438d88f03
+============================================================
+
+[2026-05-25 08:47:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-25 08:47:04 UTC]  CUSTOMER    : Who is this?
+
+[2026-05-25 08:47:05 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 08:47:12 UTC]  CUSTOMER    : Who is this?
+
+[2026-05-25 08:47:14 UTC]  AI ASSISTANT : And what's your budSure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-25 08:47:20 UTC]  CUSTOMER    : Hello? Hello?
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

@@ -1,0 +1,66 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : a1cbbc5a-6b36-2e0a-3461-4cc41aa89daa
+============================================================
+
+[2026-05-29 18:36:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-29 18:36:05 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-29 18:36:07 UTC]  AI ASSISTANT : So Westin Residency is a great option right now - would you like to know more?
+
+[2026-05-29 18:36:17 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-29 18:36:14 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-29 18:36:19 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-29 18:36:20 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 18:36:30 UTC]  CUSTOMER    : Okay, Okay, that sounds interesting.
+
+[2026-05-29 18:36:26 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-29 18:36:28 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-29 18:36:35 UTC]  AI ASSISTANT : So Westin Residency is a great option right now - would you like to know more?
+
+[2026-05-29 18:36:46 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-29 18:36:42 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-29 18:36:47 UTC]  CUSTOMER    : तेरा भरोसा नहीं है
+
+[2026-05-29 18:36:49 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 18:36:52 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-29 18:36:57 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 18:37:06 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-29 18:37:05 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-29 18:37:10 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-29 18:37:14 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 18:37:19 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-29 18:37:23 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 18:37:26 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-29 18:37:30 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 18:37:32 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-29 18:37:36 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 18:37:38 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-29 18:37:43 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (29 messages)
+============================================================

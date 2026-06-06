@@ -1,0 +1,62 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 6d8d7bf2-bda7-efcc-f421-f20dcef9d99b
+============================================================
+
+[2026-05-20 11:56:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-20 11:56:10 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-20 11:56:08 UTC]  AI ASSISTANT : So DAMAC Islands is a great option right now - would you like to know more?
+
+[2026-05-20 11:56:14 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-20 11:56:13 UTC]  AI ASSISTANT : We have DAMAC Islands, a really stronAnd what's your budget range for this?
+
+[2026-05-20 11:56:18 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-20 11:56:20 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-20 11:56:29 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-20 11:56:28 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-20 11:56:34 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-20 11:56:35 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-20 11:56:41 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-20 11:56:43 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-20 11:56:53 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-20 11:56:51 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-20 11:56:59 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-20 11:57:00 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-20 11:57:04 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-20 11:57:10 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-20 11:57:16 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-20 11:57:16 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-20 11:57:18 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-20 11:57:22 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-20 11:57:26 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-20 11:57:28 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-20 11:57:34 UTC]  CUSTOMER    : Everyone sells the thing.
+
+[2026-05-20 11:57:34 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (27 messages)
+============================================================

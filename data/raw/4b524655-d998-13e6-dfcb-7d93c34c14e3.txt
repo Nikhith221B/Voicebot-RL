@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 4b524655-d998-13e6-dfcb-7d93c34c14e3
+============================================================
+
+[2026-05-26 03:19:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-26 03:19:10 UTC]  CUSTOMER    : Hello?
+
+[2026-05-26 03:19:09 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-26 03:19:15 UTC]  CUSTOMER    : Hello? Hello?
+
+[2026-05-26 03:19:16 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-26 03:19:24 UTC]  CUSTOMER    : ...
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

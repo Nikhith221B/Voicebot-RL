@@ -1,0 +1,26 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : a586fba7-3615-c9af-5825-536d52196697
+============================================================
+
+[2026-05-20 10:23:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-20 10:23:06 UTC]  CUSTOMER    : You are foolish.
+
+[2026-05-20 10:23:10 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-20 10:23:19 UTC]  CUSTOMER    : बकवास बंद कर।
+
+[2026-05-20 10:23:18 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-20 10:23:23 UTC]  CUSTOMER    : Stop calling me.
+
+[2026-05-20 10:23:22 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-20 10:23:31 UTC]  CUSTOMER    : are are foolish.
+
+[2026-05-20 10:23:30 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (9 messages)
+============================================================

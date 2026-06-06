@@ -1,0 +1,42 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 4dd1f11b-bdff-fa2f-06a6-cfb316947fe9
+============================================================
+
+[2026-05-26 19:03:00 UTC]  AI ASSISTANT : Hello! This is Arya. Do you have a quick minute?
+
+[2026-05-26 19:03:05 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-26 19:03:09 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 19:03:18 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-26 19:03:15 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 19:03:21 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-26 19:03:22 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 19:03:30 UTC]  CUSTOMER    : Everyone sells sells the same thing.
+
+[2026-05-26 19:03:29 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-26 19:03:31 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-26 19:03:37 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 19:03:40 UTC]  CUSTOMER    : तेरा नहीं है है मुझे।
+
+[2026-05-26 19:03:45 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-26 19:03:54 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-26 19:03:52 UTC]  AI ASSISTANT : No worries - if you're not interested right now, that's fine. Have a nice day.
+
+[2026-05-26 19:03:58 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-26 19:03:58 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (17 messages)
+============================================================

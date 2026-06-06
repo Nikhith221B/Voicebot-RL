@@ -1,0 +1,62 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : ed586d95-6b01-ffa2-49de-eb16e1541f10
+============================================================
+
+[2026-05-28 17:54:00 UTC]  AI ASSISTANT : Hello! This is Arya. Do you have a quick minute?
+
+[2026-05-28 17:54:06 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 17:54:08 UTC]  AI ASSISTANT : We have DAMAC Islands, a really strong option on this corridor. Interested?
+
+[2026-05-28 17:54:18 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-28 17:54:17 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-28 17:54:26 UTC]  CUSTOMER    : I'm not sure about about this.
+
+[2026-05-28 17:54:24 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-28 17:54:32 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-28 17:54:30 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-28 17:54:38 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-28 17:54:40 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-28 17:54:44 UTC]  CUSTOMER    : Okay, that interesting.
+
+[2026-05-28 17:54:48 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-28 17:54:50 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-28 17:54:57 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-28 17:55:02 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-28 17:55:04 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-28 17:55:12 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-28 17:55:11 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-28 17:55:19 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-28 17:55:18 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-28 17:55:19 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-28 17:55:24 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-28 17:55:31 UTC]  CUSTOMER    : हाँ जी,
+
+[2026-05-28 17:55:31 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-28 17:55:39 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-28 17:55:36 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (27 messages)
+============================================================

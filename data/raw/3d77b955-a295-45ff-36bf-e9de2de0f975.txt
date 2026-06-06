@@ -1,0 +1,62 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 3d77b955-a295-45ff-36bf-e9de2de0f975
+============================================================
+
+[2026-05-29 11:09:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-29 11:09:04 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-29 11:09:08 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-29 11:09:10 UTC]  CUSTOMER    : Okay.
+
+[2026-05-29 11:09:15 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-29 11:09:21 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 11:09:22 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-29 11:09:24 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-29 11:09:27 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-29 11:09:33 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-29 11:09:32 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 11:09:41 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-29 11:09:39 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-29 11:09:42 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-29 11:09:44 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 11:09:51 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-29 11:09:51 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-29 11:10:00 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-29 11:09:58 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 11:10:07 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-29 11:10:05 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-29 11:10:14 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-29 11:10:15 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 11:10:24 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-29 11:10:23 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-29 11:10:28 UTC]  CUSTOMER    : Okay, Okay, that sounds interesting.
+
+[2026-05-29 11:10:29 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (27 messages)
+============================================================

@@ -1,0 +1,22 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 8a0858c8-abb3-6166-ae6c-09cec0d82b53
+============================================================
+
+[2026-05-20 02:53:00 UTC]  AI ASSISTANT : Hello! This is Arya. Do you have a quick minute?
+
+[2026-05-20 02:53:02 UTC]  CUSTOMER    : अभी टाइम नहीं है।
+
+[2026-05-20 02:53:04 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-20 02:53:14 UTC]  CUSTOMER    : Not now, me later.
+
+[2026-05-20 02:53:12 UTC]  AI ASSISTANT : No worries - when's a better time? I'll set a reminder to call back.
+
+[2026-05-20 02:53:17 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-20 02:53:22 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (7 messages)
+============================================================

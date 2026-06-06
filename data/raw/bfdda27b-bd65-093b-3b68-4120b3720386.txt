@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : bfdda27b-bd65-093b-3b68-4120b3720386
+============================================================
+
+[2026-05-23 10:21:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-23 10:21:09 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 10:21:06 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 10:21:14 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 10:21:10 UTC]  AI ASSISTANT : We have the Sector 65 towers, a really strong option on this corridor. Interested?
+
+[2026-05-23 10:21:13 UTC]  CUSTOMER    : Okay.
+
+[2026-05-23 10:21:16 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-23 10:21:20 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 10:21:23 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 10:21:34 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 10:21:33 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-23 10:21:42 UTC]  CUSTOMER    : Okay.
+
+[2026-05-23 10:21:43 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 10:21:51 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 10:21:47 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 10:21:48 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 10:21:52 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-23 10:22:00 UTC]  CUSTOMER    : Okay.
+
+[2026-05-23 10:22:02 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

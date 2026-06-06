@@ -1,0 +1,42 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 73daccf9-cd0f-3f4b-f8a7-ecb8eb1bd433
+============================================================
+
+[2026-05-28 20:08:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-28 20:08:08 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-28 20:08:07 UTC]  AI ASSISTANT : So Westin Residency is a great option right now - would you like to know more?
+
+[2026-05-28 20:08:13 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-28 20:08:15 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-28 20:08:20 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-28 20:08:22 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-28 20:08:29 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-28 20:08:26 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-28 20:08:34 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 20:08:37 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-28 20:08:42 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-28 20:08:48 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-28 20:08:53 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-28 20:08:57 UTC]  AI ASSISTANT : Based on this, would you like a specialist to contact you with options?
+
+[2026-05-28 20:09:04 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-28 20:09:08 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (17 messages)
+============================================================

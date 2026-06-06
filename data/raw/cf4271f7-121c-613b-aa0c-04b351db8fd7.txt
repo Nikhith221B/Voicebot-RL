@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : cf4271f7-121c-613b-aa0c-04b351db8fd7
+============================================================
+
+[2026-05-24 14:32:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-24 14:32:08 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-24 14:32:09 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-24 14:32:11 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-24 14:32:15 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-24 14:32:24 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-24 14:32:24 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-24 14:32:28 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-24 14:32:28 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-24 14:32:30 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-24 14:32:33 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-24 14:32:40 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-24 14:32:39 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-24 14:32:46 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-24 14:32:49 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-24 14:32:55 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-24 14:32:57 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-24 14:33:04 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-24 14:33:01 UTC]  AI ASSISTANT : No worries - when's a better time? I'll set a reminder to call back.
+
+[2026-05-24 14:33:06 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-24 14:33:07 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

@@ -1,0 +1,58 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 024f80a9-be9e-5b94-b18e-90c8bbc8f6e4
+============================================================
+
+[2026-05-22 22:46:00 UTC]  AI ASSISTANT : Hello! This is Rohan. Do you have a quick minute?
+
+[2026-05-22 22:46:04 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-22 22:46:08 UTC]  AI ASSISTANT : So the Sector 65 towers is a great option right now - would you like to know more?
+
+[2026-05-22 22:46:19 UTC]  CUSTOMER    : Okay.
+
+[2026-05-22 22:46:15 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-22 22:46:17 UTC]  CUSTOMER    : But how how are you different from others?
+
+[2026-05-22 22:46:23 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-22 22:46:27 UTC]  CUSTOMER    : जी, बताइए।
+
+[2026-05-22 22:46:30 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-22 22:46:37 UTC]  CUSTOMER    : तेरा भरोसा नहीं है
+
+[2026-05-22 22:46:37 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-22 22:46:46 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-22 22:46:43 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-22 22:46:47 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-22 22:46:53 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-22 22:47:01 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-22 22:47:00 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-22 22:47:07 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-22 22:47:08 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-22 22:47:17 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-22 22:47:17 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-22 22:47:22 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-22 22:47:24 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-22 22:47:30 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-22 22:47:31 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (25 messages)
+============================================================

@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 7d59f0df-3708-fb1f-bb98-747ef11a3e80
+============================================================
+
+[2026-05-26 06:36:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-26 06:36:09 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-26 06:36:08 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-26 06:36:15 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-26 06:36:14 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-26 06:36:22 UTC]  CUSTOMER    : Okay.
+
+[2026-05-26 06:36:22 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 06:36:29 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-26 06:36:27 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-26 06:36:34 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-26 06:36:33 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 06:36:36 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-26 06:36:40 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-26 06:36:43 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-26 06:36:46 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 06:36:54 UTC]  CUSTOMER    : I'm I'm not sure about this.
+
+[2026-05-26 06:36:57 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-26 06:37:01 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-26 06:37:05 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 06:37:12 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-26 06:37:11 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : f6b5ecec-9b20-2af1-33ae-2086c37abebd
+============================================================
+
+[2026-05-20 22:36:00 UTC]  AI ASSISTANT : Hello! This is Anant. Do you have a quick minute?
+
+[2026-05-20 22:36:04 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-20 22:36:08 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-20 22:36:17 UTC]  CUSTOMER    : But are you different from others?
+
+[2026-05-20 22:36:15 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-20 22:36:21 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-20 22:36:21 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-20 22:36:27 UTC]  CUSTOMER    : how are you different from others?
+
+[2026-05-20 22:36:28 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-20 22:36:34 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-20 22:36:36 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-20 22:36:43 UTC]  CUSTOMER    : तेरा भरोसा नहीं नहीं है मुझे।
+
+[2026-05-20 22:36:44 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-20 22:36:51 UTC]  CUSTOMER    : I'm not not sure about this.
+
+[2026-05-20 22:36:49 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-20 22:36:56 UTC]  CUSTOMER    : तेरा भरोसा नहीं नहीं है मुझे।
+
+[2026-05-20 22:36:58 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-20 22:37:07 UTC]  CUSTOMER    : I'm not about this.
+
+[2026-05-20 22:37:04 UTC]  AI ASSISTANT : What type of property are you lWhat type of property are you looking for - apartment or villa?
+
+[2026-05-20 22:37:14 UTC]  CUSTOMER    : But how are you different different from others?
+
+[2026-05-20 22:37:15 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

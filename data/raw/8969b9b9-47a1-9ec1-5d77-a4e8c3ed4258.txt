@@ -1,0 +1,58 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 8969b9b9-47a1-9ec1-5d77-a4e8c3ed4258
+============================================================
+
+[2026-05-27 08:31:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-27 08:31:05 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 08:31:07 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-27 08:31:13 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 08:31:15 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 08:31:20 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 08:31:23 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-27 08:31:28 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-27 08:31:32 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 08:31:37 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-27 08:31:39 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-27 08:31:49 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-27 08:31:49 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 08:31:59 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 08:31:59 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-27 08:32:03 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-27 08:32:06 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 08:32:10 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 08:32:13 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-27 08:32:21 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-27 08:32:18 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 08:32:24 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 08:32:24 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-27 08:32:29 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-27 08:32:30 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (25 messages)
+============================================================

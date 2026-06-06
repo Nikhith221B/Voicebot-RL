@@ -1,0 +1,42 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 8d9ff9ee-7b69-282f-c517-0942215bb618
+============================================================
+
+[2026-05-23 18:17:00 UTC]  AI ASSISTANT : Hello! This is Anant. Do you have a quick minute?
+
+[2026-05-23 18:17:05 UTC]  CUSTOMER    : Tomorrow morning, after 10.
+
+[2026-05-23 18:17:11 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-23 18:17:15 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 18:17:16 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 18:17:25 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 18:17:24 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 18:17:28 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 18:17:31 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 18:17:37 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 18:17:35 UTC]  AI ASSISTANT : Fair point, I get that a lot - tFair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 18:17:41 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 18:17:44 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 18:17:55 UTC]  CUSTOMER    : Tomorrow morning, after after 10.
+
+[2026-05-23 18:17:51 UTC]  AI ASSISTANT : No worries - when's a better time? I'll set a reminder to call back.
+
+[2026-05-23 18:17:56 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-23 18:17:58 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (17 messages)
+============================================================

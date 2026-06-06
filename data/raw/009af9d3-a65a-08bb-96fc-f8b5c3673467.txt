@@ -1,0 +1,58 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 009af9d3-a65a-08bb-96fc-f8b5c3673467
+============================================================
+
+[2026-05-22 03:25:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-22 03:25:03 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-22 03:25:06 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-22 03:25:14 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 03:25:12 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 03:25:22 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-22 03:25:23 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-22 03:25:30 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-22 03:25:32 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 03:25:37 UTC]  CUSTOMER    : Okay.
+
+[2026-05-22 03:25:40 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-22 03:25:48 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-22 03:25:48 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 03:25:53 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 03:25:56 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-22 03:25:58 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-22 03:26:00 UTC]  AI ASSISTANT : Which location areFair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 03:26:09 UTC]  CUSTOMER    : Okay.
+
+[2026-05-22 03:26:06 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-22 03:26:10 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-22 03:26:14 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 03:26:20 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-22 03:26:18 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-22 03:26:23 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-22 03:26:23 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (25 messages)
+============================================================

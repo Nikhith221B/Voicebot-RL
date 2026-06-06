@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 05b9348d-d341-a311-e7d0-1dd258a2ae12
+============================================================
+
+[2026-05-25 01:48:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-25 01:48:06 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-25 01:48:07 UTC]  AI ASSISTANT : So the Sector 65 towers is a great option right now - would you like to know more?
+
+[2026-05-25 01:48:14 UTC]  CUSTOMER    : Okay.
+
+[2026-05-25 01:48:17 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 01:48:18 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-25 01:48:25 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-25 01:48:32 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-25 01:48:34 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 01:48:43 UTC]  CUSTOMER    : But how are you you different from others?
+
+[2026-05-25 01:48:39 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-25 01:48:44 UTC]  CUSTOMER    : Yes, Yes, tell me.
+
+[2026-05-25 01:48:49 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 01:48:52 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-25 01:48:57 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-25 01:49:02 UTC]  CUSTOMER    : go on.
+
+[2026-05-25 01:49:02 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one peWhich location are you interested in?
+
+[2026-05-25 01:49:10 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-25 01:49:09 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-25 01:49:16 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-25 01:49:14 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 01:49:17 UTC]  CUSTOMER    : तेरा भरोसा नहीं है है मुझे।
+
+[2026-05-25 01:49:19 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

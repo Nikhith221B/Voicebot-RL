@@ -1,0 +1,42 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : b19190bf-480f-d289-19ac-622f47cd040c
+============================================================
+
+[2026-05-23 07:51:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-23 07:51:03 UTC]  CUSTOMER    : Okay.
+
+[2026-05-23 07:51:09 UTC]  AI ASSISTANT : Hello! This is Riya. Do What type of property are you looking for - apartment or villa?
+
+[2026-05-23 07:51:17 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-23 07:51:15 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 07:51:22 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-23 07:51:25 UTC]  AI ASSISTANT : What type of property are you lWhat type of property are you looking for - apartment or villa?
+
+[2026-05-23 07:51:33 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-23 07:51:33 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 07:51:38 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-23 07:51:40 UTC]  AI ASSISTANT : So DAMAC Islands is a great option right now - would you like to know more?
+
+[2026-05-23 07:51:49 UTC]  CUSTOMER    : Okay.
+
+[2026-05-23 07:51:48 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 07:51:56 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-23 07:51:56 UTC]  AI ASSISTANT : Understood. I'll leave it here then. Have a nice day.
+
+[2026-05-23 07:52:02 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 07:52:05 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (17 messages)
+============================================================

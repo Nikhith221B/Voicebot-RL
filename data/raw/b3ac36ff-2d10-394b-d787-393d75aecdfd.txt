@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : b3ac36ff-2d10-394b-d787-393d75aecdfd
+============================================================
+
+[2026-05-21 07:11:00 UTC]  AI ASSISTANT : Hello! This is Rohan. Do you have a quick minute?
+
+[2026-05-21 07:11:06 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-21 07:11:09 UTC]  AI ASSISTANT : We have Westin Residency, a really strong option on this corridor. Interested?
+
+[2026-05-21 07:11:19 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-21 07:11:18 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-21 07:11:19 UTC]  CUSTOMER    : I'm not sure this.
+
+[2026-05-21 07:11:24 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-21 07:11:28 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-21 07:11:30 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-21 07:11:36 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-21 07:11:35 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-21 07:11:39 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-21 07:11:41 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-21 07:11:46 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-21 07:11:48 UTC]  AI ASSISTANT : What's your timeSure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-21 07:11:57 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-21 07:11:56 UTC]  AI ASSISTANT : Let me repeat thaAnd what's your budget range for this?
+
+[2026-05-21 07:12:00 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-21 07:12:04 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-21 07:12:10 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-21 07:12:15 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-21 07:12:22 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-21 07:12:23 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

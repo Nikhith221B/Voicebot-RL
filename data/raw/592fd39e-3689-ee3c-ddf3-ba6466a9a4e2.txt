@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 592fd39e-3689-ee3c-ddf3-ba6466a9a4e2
+============================================================
+
+[2026-05-27 00:04:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-27 00:04:09 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-27 00:04:05 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-27 00:04:10 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-27 00:04:15 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 00:04:25 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-27 00:04:24 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 00:04:33 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-27 00:04:30 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 00:04:34 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-27 00:04:39 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 00:04:41 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-27 00:04:44 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 00:04:48 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-27 00:04:51 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-27 00:04:59 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-27 00:04:58 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 00:05:03 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-27 00:05:09 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

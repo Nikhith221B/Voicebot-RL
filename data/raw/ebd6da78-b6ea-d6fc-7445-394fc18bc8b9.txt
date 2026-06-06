@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : ebd6da78-b6ea-d6fc-7445-394fc18bc8b9
+============================================================
+
+[2026-05-20 20:45:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-20 20:45:06 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-20 20:45:08 UTC]  AI ASSISTANT : We have Royal Residences on Golf Course Road, a really strong option on this corridor. Interested?
+
+[2026-05-20 20:45:11 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-20 20:45:14 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-20 20:45:20 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-20 20:45:20 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-20 20:45:24 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-20 20:45:28 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-20 20:45:33 UTC]  CUSTOMER    : But how are you different others?
+
+[2026-05-20 20:45:36 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-20 20:45:41 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-20 20:45:45 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-20 20:45:50 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-20 20:45:55 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-20 20:46:01 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-20 20:46:03 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-20 20:46:06 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-20 20:46:07 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-20 20:46:11 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-20 20:46:16 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

@@ -1,0 +1,42 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 0ab8a974-984b-f65b-dff0-c226993ac529
+============================================================
+
+[2026-05-22 05:59:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-22 05:59:06 UTC]  CUSTOMER    : Tomorrow morning, after after 10.
+
+[2026-05-22 05:59:06 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-22 05:59:12 UTC]  CUSTOMER    : Okay.
+
+[2026-05-22 05:59:15 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 05:59:25 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-22 05:59:21 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 05:59:26 UTC]  CUSTOMER    : Okay.
+
+[2026-05-22 05:59:30 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 05:59:37 UTC]  CUSTOMER    : Okay.
+
+[2026-05-22 05:59:39 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 05:59:43 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-22 05:59:45 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-22 05:59:52 UTC]  CUSTOMER    : Not now, call me later.
+
+[2026-05-22 05:59:51 UTC]  AI ASSISTANT : Totally fine, I'll call you back at a better time. When suits you?
+
+[2026-05-22 06:00:00 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-22 06:00:02 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (17 messages)
+============================================================

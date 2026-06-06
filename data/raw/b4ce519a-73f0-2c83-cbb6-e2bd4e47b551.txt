@@ -1,0 +1,22 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : b4ce519a-73f0-2c83-cbb6-e2bd4e47b551
+============================================================
+
+[2026-05-29 06:11:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-29 06:11:06 UTC]  CUSTOMER    : You are foolish.
+
+[2026-05-29 06:11:07 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-29 06:11:13 UTC]  CUSTOMER    : You are foolish.
+
+[2026-05-29 06:11:14 UTC]  AI ASSISTANT : No worries - if you're not interested right now, that's fine. Have a nice day.
+
+[2026-05-29 06:11:17 UTC]  CUSTOMER    : बकवास बंद कर।
+
+[2026-05-29 06:11:21 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (7 messages)
+============================================================

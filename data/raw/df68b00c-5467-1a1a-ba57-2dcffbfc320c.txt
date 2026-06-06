@@ -1,0 +1,26 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : df68b00c-5467-1a1a-ba57-2dcffbfc320c
+============================================================
+
+[2026-05-25 17:23:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-25 17:23:08 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 17:23:08 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-25 17:23:16 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-25 17:23:13 UTC]  AI ASSISTANT : So DAMAC Islands is a great option right now - would you like to know more?
+
+[2026-05-25 17:23:19 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-25 17:23:20 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 17:23:31 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-25 17:23:27 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (9 messages)
+============================================================

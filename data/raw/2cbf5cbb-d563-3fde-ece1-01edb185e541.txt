@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 2cbf5cbb-d563-3fde-ece1-01edb185e541
+============================================================
+
+[2026-05-24 21:36:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-24 21:36:02 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-24 21:36:07 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-24 21:36:15 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-24 21:36:13 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-24 21:36:16 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-24 21:36:20 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-24 21:36:23 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-24 21:36:27 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-24 21:36:29 UTC]  CUSTOMER    : But how are you different different from others?
+
+[2026-05-24 21:36:36 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-24 21:36:43 UTC]  CUSTOMER    : Okay.
+
+[2026-05-24 21:36:41 UTC]  AI ASSISTANT : No, no, we're completely different from the others.
+
+[2026-05-24 21:36:47 UTC]  CUSTOMER    : भरोसा नहीं है मुझे।
+
+[2026-05-24 21:36:47 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-24 21:36:52 UTC]  CUSTOMER    : Okay.
+
+[2026-05-24 21:36:53 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-24 21:36:55 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-24 21:37:00 UTC]  AI ASSISTANT : No worries - when's a better time? I'll set a reminder to call back.
+
+[2026-05-24 21:37:08 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-24 21:37:08 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

@@ -1,0 +1,30 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 0ff81bdf-8fc6-3b2d-52a1-f86bd8b525fc
+============================================================
+
+[2026-05-29 00:54:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-29 00:54:04 UTC]  CUSTOMER    : Tomorrow morning, after 10.
+
+[2026-05-29 00:54:08 UTC]  AI ASSISTANT : We have Royal Residences on Golf Course Road, a really strong option on this corridor. Interested?
+
+[2026-05-29 00:54:13 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 00:54:16 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 00:54:19 UTC]  CUSTOMER    : टाइम नहीं है।
+
+[2026-05-29 00:54:25 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-29 00:54:31 UTC]  CUSTOMER    : अभी टाइम नहीं है।
+
+[2026-05-29 00:54:32 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-29 00:54:40 UTC]  CUSTOMER    : Tomorrow morning, after 10.
+
+[2026-05-29 00:54:37 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (11 messages)
+============================================================

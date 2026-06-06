@@ -1,0 +1,18 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : ad38a359-885e-1523-6db7-06f85af72c14
+============================================================
+
+[2026-05-24 15:34:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-24 15:34:05 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-24 15:34:07 UTC]  AI ASSISTANT : No worries - when's a better time? I'll set a reminder to call back.
+
+[2026-05-24 15:34:16 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-24 15:34:14 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (5 messages)
+============================================================

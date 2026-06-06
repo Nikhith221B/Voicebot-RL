@@ -1,0 +1,26 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 76209d56-d572-c75b-da7c-f64d021f06ac
+============================================================
+
+[2026-05-26 04:53:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-26 04:53:11 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-26 04:53:09 UTC]  AI ASSISTANT : Hi Rohan here - is thiWe have the Sector 65 towers, a really strong option on this corridor. Interested?
+
+[2026-05-26 04:53:16 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-26 04:53:20 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 04:53:25 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-26 04:53:28 UTC]  AI ASSISTANT : No worries - when's a better time? I'll set a reminder to call back.
+
+[2026-05-26 04:53:35 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-26 04:53:36 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (9 messages)
+============================================================

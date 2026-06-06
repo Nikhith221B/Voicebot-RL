@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 55733bdb-136f-03a3-e420-1923c2c490a5
+============================================================
+
+[2026-05-23 06:10:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-23 06:10:01 UTC]  CUSTOMER    : Okay.
+
+[2026-05-23 06:10:08 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-23 06:10:15 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 06:10:16 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 06:10:19 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 06:10:21 UTC]  AI ASSISTANT : So DAMAC Islands is a great option right now - would you like to know more?
+
+[2026-05-23 06:10:29 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 06:10:31 UTC]  AI ASSISTANT : So DAMAC Islands is a great option right now - would you like to know more?
+
+[2026-05-23 06:10:38 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 06:10:39 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 06:10:43 UTC]  CUSTOMER    : Okay.
+
+[2026-05-23 06:10:48 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 06:10:58 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 06:10:55 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 06:10:58 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 06:10:59 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 06:11:03 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 06:11:05 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 914ee579-93d9-ec9a-e683-7ae5aa1a7b11
+============================================================
+
+[2026-05-29 15:23:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-29 15:23:02 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-29 15:23:07 UTC]  AI ASSISTANT : Hi Rohan here - is thiAnd what's your budget range for this?
+
+[2026-05-29 15:23:13 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-29 15:23:15 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 15:23:20 UTC]  CUSTOMER    : But But how are you from others?
+
+[2026-05-29 15:23:23 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 15:23:33 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-29 15:23:31 UTC]  AI ASSISTANT : And what's your budFair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-29 15:23:36 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-29 15:23:41 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 15:23:50 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-29 15:23:47 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-29 15:23:54 UTC]  CUSTOMER    : तेरा भरोसा है
+
+[2026-05-29 15:23:56 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 15:24:03 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-29 15:24:01 UTC]  AI ASSISTANT : Understood. I'll leave it here then. Have a nice day.
+
+[2026-05-29 15:24:09 UTC]  CUSTOMER    : Okay.
+
+[2026-05-29 15:24:10 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

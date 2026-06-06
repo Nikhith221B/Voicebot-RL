@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : ced3feca-abd6-8bc7-5484-175a1ffcd5fa
+============================================================
+
+[2026-05-25 00:56:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-25 00:56:04 UTC]  CUSTOMER    : Okay.
+
+[2026-05-25 00:56:08 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-25 00:56:15 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-25 00:56:13 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-25 00:56:19 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 00:56:19 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-25 00:56:28 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-25 00:56:29 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-25 00:56:34 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 00:56:36 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-25 00:56:43 UTC]  CUSTOMER    : But how are you different different from others?
+
+[2026-05-25 00:56:43 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-25 00:56:47 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-25 00:56:49 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-25 00:56:52 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 00:56:55 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-25 00:57:05 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-25 00:57:01 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-25 00:57:11 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-25 00:57:10 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-25 00:57:17 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-25 00:57:17 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

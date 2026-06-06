@@ -1,0 +1,18 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 943a8352-48eb-1955-4439-109a781c2856
+============================================================
+
+[2026-05-24 07:50:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-24 07:50:03 UTC]  CUSTOMER    : Tomorrow morning, after 10.
+
+[2026-05-24 07:50:08 UTC]  AI ASSISTANT : Totally fine, I'll call you back at a better time. When suits you?
+
+[2026-05-24 07:50:14 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-24 07:50:14 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (5 messages)
+============================================================

@@ -1,0 +1,26 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 36efd7c7-7395-66f5-e464-4668feded5c0
+============================================================
+
+[2026-05-22 09:59:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-22 09:59:10 UTC]  CUSTOMER    : You are foolish.
+
+[2026-05-22 09:59:07 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-22 09:59:13 UTC]  CUSTOMER    : You are foolish.
+
+[2026-05-22 09:59:15 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-22 09:59:20 UTC]  CUSTOMER    : You are foolish.
+
+[2026-05-22 09:59:22 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-22 09:59:28 UTC]  CUSTOMER    : बकवास बंद कर।
+
+[2026-05-22 09:59:29 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (9 messages)
+============================================================

@@ -1,0 +1,18 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 6347da56-4d88-db95-117f-7b21223987dd
+============================================================
+
+[2026-05-23 16:42:00 UTC]  AI ASSISTANT : Hello! This is Anant. Do you have a quick minute?
+
+[2026-05-23 16:42:05 UTC]  CUSTOMER    : Not now, call me later.
+
+[2026-05-23 16:42:06 UTC]  AI ASSISTANT : No worries - when's a better time? I'll set a reminder to call back.
+
+[2026-05-23 16:42:14 UTC]  CUSTOMER    : Yes, me.
+
+[2026-05-23 16:42:15 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (5 messages)
+============================================================

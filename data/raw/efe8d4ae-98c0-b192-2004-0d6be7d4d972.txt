@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : efe8d4ae-98c0-b192-2004-0d6be7d4d972
+============================================================
+
+[2026-05-22 07:35:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-22 07:35:06 UTC]  CUSTOMER    : Hello? Hello?
+
+[2026-05-22 07:35:11 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-22 07:35:13 UTC]  CUSTOMER    : ...
+
+[2026-05-22 07:35:19 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 07:35:23 UTC]  CUSTOMER    : ...
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

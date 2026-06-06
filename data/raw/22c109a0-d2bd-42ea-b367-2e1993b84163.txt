@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 22c109a0-d2bd-42ea-b367-2e1993b84163
+============================================================
+
+[2026-05-21 12:00:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-21 12:00:04 UTC]  CUSTOMER    : Okay.
+
+[2026-05-21 12:00:05 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-21 12:00:08 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-21 12:00:10 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-21 12:00:14 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-21 12:00:17 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-21 12:00:22 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-21 12:00:28 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-21 12:00:37 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-21 12:00:35 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-21 12:00:42 UTC]  CUSTOMER    : Okay.
+
+[2026-05-21 12:00:44 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-21 12:00:47 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-21 12:00:51 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-21 12:01:01 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-21 12:00:58 UTC]  AI ASSISTANT : So the Sector 65 towers is a great option right now - would you like to know more?
+
+[2026-05-21 12:01:00 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-21 12:01:04 UTC]  AI ASSISTANT : Great - I can have someone get in touch with the details. Shall I?
+
+[2026-05-21 12:01:07 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-21 12:01:10 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

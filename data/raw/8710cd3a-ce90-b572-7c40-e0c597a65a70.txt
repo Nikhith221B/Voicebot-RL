@@ -1,0 +1,30 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 8710cd3a-ce90-b572-7c40-e0c597a65a70
+============================================================
+
+[2026-05-25 17:52:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-25 17:52:04 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 17:52:05 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-25 17:52:07 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-25 17:52:13 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-25 17:52:17 UTC]  CUSTOMER    : But how how are you different from others?
+
+[2026-05-25 17:52:19 UTC]  AI ASSISTANT : What type of property are you lAnd what's your budget range for this?
+
+[2026-05-25 17:52:24 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-25 17:52:28 UTC]  AI ASSISTANT : No worries - if you're not interested right now, that's fine. Have a nice day.
+
+[2026-05-25 17:52:36 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 17:52:36 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (11 messages)
+============================================================

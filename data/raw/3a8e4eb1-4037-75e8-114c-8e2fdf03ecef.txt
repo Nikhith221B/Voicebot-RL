@@ -1,0 +1,26 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 3a8e4eb1-4037-75e8-114c-8e2fdf03ecef
+============================================================
+
+[2026-05-23 01:12:00 UTC]  AI ASSISTANT : Hello! This is Arya. Do you have a quick minute?
+
+[2026-05-23 01:12:03 UTC]  CUSTOMER    : बकवास बंद कर।
+
+[2026-05-23 01:12:06 UTC]  AI ASSISTANT : So Westin Residency is a great option right now - would you like to know more?
+
+[2026-05-23 01:12:10 UTC]  CUSTOMER    : बकवास बंद कर।
+
+[2026-05-23 01:12:12 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-23 01:12:20 UTC]  CUSTOMER    : बकवास बंद कर।
+
+[2026-05-23 01:12:18 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-23 01:12:23 UTC]  CUSTOMER    : बकवास बंद कर।
+
+[2026-05-23 01:12:26 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (9 messages)
+============================================================

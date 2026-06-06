@@ -1,0 +1,18 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 9fbad047-475f-2d90-203a-38fec4350f37
+============================================================
+
+[2026-05-28 19:49:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-28 19:49:05 UTC]  CUSTOMER    : Stop calling me.
+
+[2026-05-28 19:49:04 UTC]  AI ASSISTANT : Understood. I'll leave it here then. Have a nice day.
+
+[2026-05-28 19:49:09 UTC]  CUSTOMER    : Stop calling me.
+
+[2026-05-28 19:49:12 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (5 messages)
+============================================================

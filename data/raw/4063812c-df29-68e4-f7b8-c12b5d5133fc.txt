@@ -1,0 +1,42 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 4063812c-df29-68e4-f7b8-c12b5d5133fc
+============================================================
+
+[2026-05-20 01:06:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-20 01:06:10 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-20 01:06:11 UTC]  AI ASSISTANT : Hello! This is Arya. Do What type of property are you looking for - apartment or villa?
+
+[2026-05-20 01:06:16 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-20 01:06:21 UTC]  AI ASSISTANT : What type of property are you lAnd what's your budget range for this?
+
+[2026-05-20 01:06:25 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-20 01:06:25 UTC]  AI ASSISTANT : And what's your budAnd what's your budget range for this?
+
+[2026-05-20 01:06:28 UTC]  CUSTOMER    : I'm not not sure about this.
+
+[2026-05-20 01:06:31 UTC]  AI ASSISTANT : And what's your budAnd what's your budget range for this?
+
+[2026-05-20 01:06:38 UTC]  CUSTOMER    : I'm not sure about about this.
+
+[2026-05-20 01:06:39 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-20 01:06:45 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-20 01:06:50 UTC]  AI ASSISTANT : What type of property are you lWe have the Sector 65 towers, a really strong option on this corridor. Interested?
+
+[2026-05-20 01:06:57 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-20 01:06:54 UTC]  AI ASSISTANT : No worries - if you're not interested right now, that's fine. Have a nice day.
+
+[2026-05-20 01:06:59 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-20 01:07:02 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (17 messages)
+============================================================

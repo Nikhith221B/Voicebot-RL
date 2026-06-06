@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 7c9a3213-a757-5642-bfd5-0c740e9e0b57
+============================================================
+
+[2026-05-23 23:00:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-23 23:00:08 UTC]  CUSTOMER    : Okay.
+
+[2026-05-23 23:00:08 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 23:00:12 UTC]  CUSTOMER    : I'm I'm not sure about this.
+
+[2026-05-23 23:00:14 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 23:00:15 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-23 23:00:18 UTC]  AI ASSISTANT : That's not really an issue, let's move on.
+
+[2026-05-23 23:00:26 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-23 23:00:29 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 23:00:33 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-23 23:00:40 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 23:00:48 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-23 23:00:48 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 23:00:59 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-23 23:00:59 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-23 23:01:05 UTC]  CUSTOMER    : But are you different from others? others?
+
+[2026-05-23 23:01:09 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 23:01:12 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-23 23:01:14 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : d82082c6-04ae-19d1-177c-7d7345b1d3d4
+============================================================
+
+[2026-05-25 19:48:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-25 19:48:08 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-25 19:48:11 UTC]  AI ASSISTANT : We have Westin Residency, a really strong option on this corridor. Interested?
+
+[2026-05-25 19:48:18 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 19:48:21 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-25 19:48:29 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-25 19:48:26 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-25 19:48:29 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-25 19:48:33 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-25 19:48:37 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-25 19:48:42 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-25 19:48:51 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-25 19:48:50 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-25 19:48:56 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-25 19:48:56 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 19:49:03 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-25 19:49:03 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-25 19:49:07 UTC]  CUSTOMER    : जी, बताइए।
+
+[2026-05-25 19:49:11 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 19:49:18 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-25 19:49:16 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

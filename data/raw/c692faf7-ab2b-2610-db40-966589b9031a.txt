@@ -1,0 +1,18 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : c692faf7-ab2b-2610-db40-966589b9031a
+============================================================
+
+[2026-05-25 03:37:00 UTC]  AI ASSISTANT : Hello! This is Anant. Do you have a quick minute?
+
+[2026-05-25 03:37:07 UTC]  CUSTOMER    : You are foolish.
+
+[2026-05-25 03:37:09 UTC]  AI ASSISTANT : No worries - if you're not interested right now, that's fine. Have a nice day.
+
+[2026-05-25 03:37:20 UTC]  CUSTOMER    : बकवास बंद कर।
+
+[2026-05-25 03:37:17 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (5 messages)
+============================================================

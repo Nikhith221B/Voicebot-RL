@@ -1,0 +1,30 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 8653a7ab-63e2-e4d9-170e-81748b177355
+============================================================
+
+[2026-05-22 15:00:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-22 15:00:06 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 15:00:07 UTC]  AI ASSISTANT : No, no, we're completely different from the others.
+
+[2026-05-22 15:00:11 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-22 15:00:15 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-22 15:00:17 UTC]  CUSTOMER    : What is this meanwhile?
+
+[2026-05-22 15:00:20 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-22 15:00:24 UTC]  CUSTOMER    : I'm sure this.
+
+[2026-05-22 15:00:27 UTC]  AI ASSISTANT : No worries - if you're not interested right now, that's fine. Have a nice day.
+
+[2026-05-22 15:00:32 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 15:00:34 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (11 messages)
+============================================================

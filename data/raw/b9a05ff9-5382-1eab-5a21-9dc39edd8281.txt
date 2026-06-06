@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : b9a05ff9-5382-1eab-5a21-9dc39edd8281
+============================================================
+
+[2026-05-28 15:09:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-28 15:09:01 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 15:09:06 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-28 15:09:10 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 15:09:13 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-28 15:09:16 UTC]  CUSTOMER    : Okay. Okay.
+
+[2026-05-28 15:09:22 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-28 15:09:30 UTC]  CUSTOMER    : What is this meanwhile?
+
+[2026-05-28 15:09:33 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-28 15:09:42 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-28 15:09:40 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-28 15:09:45 UTC]  CUSTOMER    : समझ में नहीं आया।
+
+[2026-05-28 15:09:47 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-28 15:09:55 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-28 15:09:57 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-28 15:10:01 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-28 15:10:04 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-28 15:10:08 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-28 15:10:10 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

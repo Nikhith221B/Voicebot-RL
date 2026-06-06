@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 72503659-13f7-8dec-db9a-757e22fd2576
+============================================================
+
+[2026-05-22 06:03:00 UTC]  AI ASSISTANT : Hello! This is Rohan. Do you have a quick minute?
+
+[2026-05-22 06:03:09 UTC]  CUSTOMER    : ...
+
+[2026-05-22 06:03:09 UTC]  AI ASSISTANT : We have DAMAC Islands, a really strong option on this corridor. Interested?
+
+[2026-05-22 06:03:15 UTC]  CUSTOMER    : ...
+
+[2026-05-22 06:03:17 UTC]  AI ASSISTANT : So DAMAC Islands is a great option riNo, no, we're completely different from the others.
+
+[2026-05-22 06:03:22 UTC]  CUSTOMER    : Hello? Hello?
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

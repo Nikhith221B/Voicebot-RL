@@ -1,0 +1,38 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 0af39840-fbd2-f278-13fa-0db1b4c87c3e
+============================================================
+
+[2026-05-28 17:45:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-28 17:45:07 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-28 17:45:11 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-28 17:45:14 UTC]  CUSTOMER    : Yes, Yes, tell me.
+
+[2026-05-28 17:45:16 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-28 17:45:19 UTC]  CUSTOMER    : हाँ जी,
+
+[2026-05-28 17:45:24 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-28 17:45:28 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-28 17:45:31 UTC]  AI ASSISTANT : What type of property are you lAnd what's your budget range for this?
+
+[2026-05-28 17:45:34 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-28 17:45:36 UTC]  AI ASSISTANT : And what's your budWe have DAMAC Islands, a really strong option on this corridor. Interested?
+
+[2026-05-28 17:45:41 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-28 17:45:45 UTC]  AI ASSISTANT : No worries - when's a better time? I'll set a reminder to call back.
+
+[2026-05-28 17:45:53 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-28 17:45:52 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (15 messages)
+============================================================

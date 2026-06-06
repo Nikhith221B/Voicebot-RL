@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : bb3481a2-73fb-8299-22c8-38cacd310d3b
+============================================================
+
+[2026-05-21 09:32:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-21 09:32:03 UTC]  CUSTOMER    : Okay.
+
+[2026-05-21 09:32:09 UTC]  AI ASSISTANT : So DAMAC Islands is a great option right now - would you like to know more?
+
+[2026-05-21 09:32:13 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-21 09:32:17 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-21 09:32:20 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-21 09:32:25 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-21 09:32:28 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-21 09:32:30 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-21 09:32:36 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-21 09:32:38 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-21 09:32:42 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-21 09:32:44 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-21 09:32:50 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-21 09:32:52 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-21 09:33:00 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-21 09:32:57 UTC]  AI ASSISTANT : Great - I can have someone get in touch with the details. Shall I?
+
+[2026-05-21 09:33:01 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-21 09:33:06 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

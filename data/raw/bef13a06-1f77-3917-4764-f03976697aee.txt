@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : bef13a06-1f77-3917-4764-f03976697aee
+============================================================
+
+[2026-05-23 02:13:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-23 02:13:08 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 02:13:06 UTC]  AI ASSISTANT : So the Sector 65 towers is a great option right now - would you like to know more?
+
+[2026-05-23 02:13:13 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-23 02:13:16 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 02:13:19 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-23 02:13:23 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 02:13:27 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-23 02:13:34 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 02:13:36 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-23 02:13:38 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 02:13:45 UTC]  CUSTOMER    : हाँ जी, जी, बताइए।
+
+[2026-05-23 02:13:44 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-23 02:13:48 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-23 02:13:53 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 02:14:01 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-23 02:14:01 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-23 02:14:09 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-23 02:14:07 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-23 02:14:10 UTC]  CUSTOMER    : हाँ जी, बताइए। बताइए।
+
+[2026-05-23 02:14:15 UTC]  AI ASSISTANT : Great - I can have someone get in touch with the details. Shall I?
+
+[2026-05-23 02:14:20 UTC]  CUSTOMER    : that sounds interesting.
+
+[2026-05-23 02:14:26 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

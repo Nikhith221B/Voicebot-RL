@@ -1,0 +1,30 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 47cf7983-e10f-d1db-c3ed-43250e9375d8
+============================================================
+
+[2026-05-27 09:40:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-27 09:40:08 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-27 09:40:10 UTC]  AI ASSISTANT : Hello! This is Anant. DoWhat type of property are you looking for - apartment or villa?
+
+[2026-05-27 09:40:19 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-27 09:40:19 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-27 09:40:23 UTC]  CUSTOMER    : Everyone sells same thing.
+
+[2026-05-27 09:40:26 UTC]  AI ASSISTANT : What type of property are you lWhat's your timeline for buying?
+
+[2026-05-27 09:40:33 UTC]  CUSTOMER    : I'm not sure this.
+
+[2026-05-27 09:40:34 UTC]  AI ASSISTANT : We have Westin Residency, a really strong option on this corridor. Interested?
+
+[2026-05-27 09:40:42 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-27 09:40:39 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (11 messages)
+============================================================

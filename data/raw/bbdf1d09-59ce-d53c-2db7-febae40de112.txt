@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : bbdf1d09-59ce-d53c-2db7-febae40de112
+============================================================
+
+[2026-05-26 21:19:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-26 21:19:08 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-26 21:19:09 UTC]  AI ASSISTANT : We have DAMAC Islands, a really strong option on this corridor. Interested?
+
+[2026-05-26 21:19:17 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-26 21:19:17 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-26 21:19:23 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-26 21:19:21 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-26 21:19:29 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-26 21:19:29 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 21:19:38 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-26 21:19:35 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-26 21:19:44 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-26 21:19:42 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-26 21:19:49 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-26 21:19:51 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-26 21:19:57 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-26 21:20:01 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 21:20:05 UTC]  CUSTOMER    : Everyone the the same thing.
+
+[2026-05-26 21:20:10 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-26 21:20:18 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-26 21:20:20 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 21:20:28 UTC]  CUSTOMER    : But you different from from others?
+
+[2026-05-26 21:20:27 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

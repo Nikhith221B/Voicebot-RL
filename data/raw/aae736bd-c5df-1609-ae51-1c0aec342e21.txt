@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : aae736bd-c5df-1609-ae51-1c0aec342e21
+============================================================
+
+[2026-05-20 23:53:00 UTC]  AI ASSISTANT : Hello! This is Anant. Do you have a quick minute?
+
+[2026-05-20 23:53:04 UTC]  CUSTOMER    : Hello? Hello?
+
+[2026-05-20 23:53:08 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-20 23:53:15 UTC]  CUSTOMER    : ...
+
+[2026-05-20 23:53:17 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-20 23:53:21 UTC]  CUSTOMER    : Who is this?
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 24db90f5-e2b1-5c26-19a1-2a0ffb06f646
+============================================================
+
+[2026-05-28 21:51:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-28 21:51:11 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 21:51:08 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-28 21:51:12 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-28 21:51:13 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-28 21:51:19 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-28 21:51:20 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-28 21:51:26 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-28 21:51:26 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-28 21:51:31 UTC]  CUSTOMER    : I'm sure about this.
+
+[2026-05-28 21:51:36 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-28 21:51:37 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-28 21:51:42 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-28 21:51:51 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-28 21:51:49 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-28 21:51:59 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-28 21:51:58 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-28 21:52:04 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-28 21:52:04 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

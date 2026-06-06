@@ -1,0 +1,42 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 6841a42e-01f5-c4a6-1264-8d7eb64c8983
+============================================================
+
+[2026-05-22 19:32:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-22 19:32:07 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 19:32:10 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-22 19:32:14 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-22 19:32:16 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-22 19:32:22 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-22 19:32:26 UTC]  AI ASSISTANT : What type of property are you lWhat type of property are you looking for - apartment or villa?
+
+[2026-05-22 19:32:32 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-22 19:32:31 UTC]  AI ASSISTANT : What type of property are you lWhat's your timeline for buying?
+
+[2026-05-22 19:32:38 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-22 19:32:37 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-22 19:32:42 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-22 19:32:44 UTC]  AI ASSISTANT : We have Royal Residences on Golf Course Road, a really strong option on this corridor. Interested?
+
+[2026-05-22 19:32:51 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-22 19:32:54 UTC]  AI ASSISTANT : Understood. I'll leave it here then. Have a nice day.
+
+[2026-05-22 19:33:05 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-22 19:33:04 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (17 messages)
+============================================================

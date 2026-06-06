@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 9bc2f1e5-9b68-b5e6-6ba1-16fea6942ed8
+============================================================
+
+[2026-05-28 16:50:00 UTC]  AI ASSISTANT : Hello! This is Arya. Do you have a quick minute?
+
+[2026-05-28 16:50:05 UTC]  CUSTOMER    : Who is this?
+
+[2026-05-28 16:50:08 UTC]  AI ASSISTANT : We have the Sector 65 towers, a really strong option on this corridor. Interested?
+
+[2026-05-28 16:50:11 UTC]  CUSTOMER    : ...
+
+[2026-05-28 16:50:17 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-28 16:50:23 UTC]  CUSTOMER    : ...
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

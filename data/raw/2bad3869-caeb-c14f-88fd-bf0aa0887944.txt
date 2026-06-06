@@ -1,0 +1,18 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 2bad3869-caeb-c14f-88fd-bf0aa0887944
+============================================================
+
+[2026-05-23 21:13:00 UTC]  AI ASSISTANT : Hello! This is Rohan. Do you have a quick minute?
+
+[2026-05-23 21:13:05 UTC]  CUSTOMER    : Stop calling me.
+
+[2026-05-23 21:13:07 UTC]  AI ASSISTANT : Understood. I'll leave it here then. Have a nice day.
+
+[2026-05-23 21:13:15 UTC]  CUSTOMER    : You are foolish.
+
+[2026-05-23 21:13:17 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (5 messages)
+============================================================

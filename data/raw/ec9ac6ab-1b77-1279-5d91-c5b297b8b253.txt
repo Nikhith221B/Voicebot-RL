@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : ec9ac6ab-1b77-1279-5d91-c5b297b8b253
+============================================================
+
+[2026-05-23 14:01:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-23 14:01:08 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 14:01:09 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-23 14:01:14 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 14:01:16 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-23 14:01:21 UTC]  CUSTOMER    : हाँ जी, बताइए। बताइए।
+
+[2026-05-23 14:01:27 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 14:01:29 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-23 14:01:33 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 14:01:38 UTC]  CUSTOMER    : Okay, that interesting. interesting.
+
+[2026-05-23 14:01:42 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-23 14:01:48 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-23 14:01:52 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 14:02:02 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 14:01:59 UTC]  AI ASSISTANT : So the Sector 65 towers is a great option right now - would you like to know more?
+
+[2026-05-23 14:02:05 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-23 14:02:08 UTC]  AI ASSISTANT : Based on this, would you like a specialist to contact you with options?
+
+[2026-05-23 14:02:16 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-23 14:02:12 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

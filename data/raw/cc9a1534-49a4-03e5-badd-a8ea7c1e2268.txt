@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : cc9a1534-49a4-03e5-badd-a8ea7c1e2268
+============================================================
+
+[2026-05-23 08:55:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-23 08:55:06 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 08:55:09 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-23 08:55:11 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 08:55:15 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 08:55:22 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 08:55:21 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 08:55:26 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 08:55:30 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 08:55:31 UTC]  CUSTOMER    : Okay.
+
+[2026-05-23 08:55:35 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 08:55:38 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 08:55:41 UTC]  AI ASSISTANT : That's not really an issue, let's move on.
+
+[2026-05-23 08:55:44 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-23 08:55:50 UTC]  AI ASSISTANT : No, no, we're completely different from the others.
+
+[2026-05-23 08:55:53 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-23 08:55:55 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-23 08:56:03 UTC]  CUSTOMER    : समझ में नहीं आया।
+
+[2026-05-23 08:56:06 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 08:56:11 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 08:56:14 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

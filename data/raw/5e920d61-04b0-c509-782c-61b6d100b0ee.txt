@@ -1,0 +1,34 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 5e920d61-04b0-c509-782c-61b6d100b0ee
+============================================================
+
+[2026-05-24 16:07:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-24 16:07:05 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-24 16:07:04 UTC]  AI ASSISTANT : We have the Sector 65 towers, a really strong option on this corridor. Interested?
+
+[2026-05-24 16:07:14 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-24 16:07:13 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-24 16:07:16 UTC]  CUSTOMER    : What is this meanwhile?
+
+[2026-05-24 16:07:19 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-24 16:07:26 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-24 16:07:24 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-24 16:07:31 UTC]  CUSTOMER    : What this meanwhile?
+
+[2026-05-24 16:07:35 UTC]  AI ASSISTANT : No, no, we're completely different from the others.
+
+[2026-05-24 16:07:37 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-24 16:07:41 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (13 messages)
+============================================================

@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : e1091de2-0e28-2fde-2064-0cb2b8b3de3b
+============================================================
+
+[2026-05-27 03:56:00 UTC]  AI ASSISTANT : Hello! This is Rohan. Do you have a quick minute?
+
+[2026-05-27 03:56:05 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-27 03:56:05 UTC]  AI ASSISTANT : We have the Sector 65 towers, a really strong option on this corridor. Interested?
+
+[2026-05-27 03:56:07 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-27 03:56:09 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 03:56:14 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-27 03:56:16 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 03:56:19 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-27 03:56:20 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-27 03:56:27 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-27 03:56:24 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-27 03:56:26 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-27 03:56:30 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-27 03:56:35 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 03:56:39 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-27 03:56:47 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-27 03:56:43 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-27 03:56:48 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-27 03:56:50 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

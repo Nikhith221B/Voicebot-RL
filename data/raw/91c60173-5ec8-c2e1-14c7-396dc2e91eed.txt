@@ -1,0 +1,38 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 91c60173-5ec8-c2e1-14c7-396dc2e91eed
+============================================================
+
+[2026-05-23 04:00:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-23 04:00:07 UTC]  CUSTOMER    : Okay.
+
+[2026-05-23 04:00:09 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-23 04:00:17 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 04:00:17 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-23 04:00:22 UTC]  CUSTOMER    : Okay.
+
+[2026-05-23 04:00:26 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 04:00:31 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-23 04:00:32 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 04:00:41 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 04:00:39 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 04:00:45 UTC]  CUSTOMER    : not sure about this. this.
+
+[2026-05-23 04:00:47 UTC]  AI ASSISTANT : Totally fine, I'll call you back at a better time. When suits you?
+
+[2026-05-23 04:00:53 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 04:00:55 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (15 messages)
+============================================================

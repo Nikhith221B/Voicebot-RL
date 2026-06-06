@@ -1,0 +1,18 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 01759224-b1a7-d9d7-9fea-bd53041b45c5
+============================================================
+
+[2026-05-23 08:21:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-23 08:21:03 UTC]  CUSTOMER    : अभी टाइम नहीं है।
+
+[2026-05-23 08:21:06 UTC]  AI ASSISTANT : Totally fine, I'll call you back at a better time. When suits you?
+
+[2026-05-23 08:21:09 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-23 08:21:11 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (5 messages)
+============================================================

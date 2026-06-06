@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 0713b7a0-ee6c-7123-eacb-5ef427a662e5
+============================================================
+
+[2026-05-28 20:04:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-28 20:04:04 UTC]  CUSTOMER    : Okay.
+
+[2026-05-28 20:04:05 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-28 20:04:09 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-28 20:04:14 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-28 20:04:19 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 20:04:21 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-28 20:04:29 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-28 20:04:30 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-28 20:04:40 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-28 20:04:36 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-28 20:04:41 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-28 20:04:43 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-28 20:04:49 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-28 20:04:49 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-28 20:04:54 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-28 20:04:56 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-28 20:05:04 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-28 20:05:04 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-28 20:05:11 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 20:05:12 UTC]  AI ASSISTANT : So Royal Residences on Golf Course Road is a great option right now - would you like to know more?
+
+[2026-05-28 20:05:21 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-28 20:05:17 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

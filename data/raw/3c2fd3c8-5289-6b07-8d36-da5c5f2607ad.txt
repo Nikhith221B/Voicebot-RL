@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 3c2fd3c8-5289-6b07-8d36-da5c5f2607ad
+============================================================
+
+[2026-05-26 07:35:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-26 07:35:06 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-26 07:35:09 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-26 07:35:13 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-26 07:35:15 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-26 07:35:21 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-26 07:35:26 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-26 07:35:37 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-26 07:35:37 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 07:35:40 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-26 07:35:44 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 07:35:53 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-26 07:35:49 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-26 07:35:53 UTC]  CUSTOMER    : Okay.
+
+[2026-05-26 07:35:55 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-26 07:35:59 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-26 07:36:02 UTC]  AI ASSISTANT : What's your timeWe have Royal Residences on Golf Course Road, a really strong option on this corridor. Interested?
+
+[2026-05-26 07:36:05 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-26 07:36:08 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-26 07:36:16 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-26 07:36:16 UTC]  AI ASSISTANT : Great - I can have someone get in touch with the details. Shall I?
+
+[2026-05-26 07:36:24 UTC]  CUSTOMER    : हाँ बताइए।
+
+[2026-05-26 07:36:24 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

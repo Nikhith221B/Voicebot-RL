@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : c3c1119c-22b2-ed97-2ba3-3a92dfb178b6
+============================================================
+
+[2026-05-23 06:15:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-23 06:15:07 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 06:15:08 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-23 06:15:15 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 06:15:16 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-23 06:15:23 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-23 06:15:26 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 06:15:28 UTC]  CUSTOMER    : जी, बताइए।
+
+[2026-05-23 06:15:31 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 06:15:39 UTC]  CUSTOMER    : Okay, sounds interesting.
+
+[2026-05-23 06:15:42 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-23 06:15:47 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-23 06:15:50 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-23 06:15:51 UTC]  CUSTOMER    : Yes, Yes, go on.
+
+[2026-05-23 06:15:58 UTC]  AI ASSISTANT : We have Royal Residences on Golf Course Road, a really strong option on this corridor. Interested?
+
+[2026-05-23 06:16:00 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-23 06:16:02 UTC]  AI ASSISTANT : Great - I can have someone get in touch with the details. Shall I?
+
+[2026-05-23 06:16:04 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-23 06:16:10 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

@@ -1,0 +1,58 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 8914e258-fbf0-6320-0961-1464acb8ed95
+============================================================
+
+[2026-05-27 15:35:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-27 15:35:09 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-27 15:35:10 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-27 15:35:20 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-27 15:35:20 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-27 15:35:27 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-27 15:35:29 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 15:35:35 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-27 15:35:34 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 15:35:45 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-27 15:35:44 UTC]  AI ASSISTANT : And what's your budFair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 15:35:52 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-27 15:35:50 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 15:35:54 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-27 15:35:54 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-27 15:36:01 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-27 15:36:00 UTC]  AI ASSISTANT : So DAMAC Islands is a great option right now - would you like to know more?
+
+[2026-05-27 15:36:07 UTC]  CUSTOMER    : But how how are you different from others?
+
+[2026-05-27 15:36:07 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 15:36:13 UTC]  CUSTOMER    : Okay, that sounds
+
+[2026-05-27 15:36:14 UTC]  AI ASSISTANT : That's not really an issue, let's move on.
+
+[2026-05-27 15:36:22 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-27 15:36:23 UTC]  AI ASSISTANT : Understood. I'll leave it here then. Have a nice day.
+
+[2026-05-27 15:36:30 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-27 15:36:34 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (25 messages)
+============================================================

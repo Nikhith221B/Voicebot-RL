@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 2c3d7a04-5404-1e05-a8fe-eee0c1f158b3
+============================================================
+
+[2026-05-23 22:07:00 UTC]  AI ASSISTANT : Hello! This is Rohan. Do you have a quick minute?
+
+[2026-05-23 22:07:10 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 22:07:11 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 22:07:17 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-23 22:07:18 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 22:07:26 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-23 22:07:26 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 22:07:37 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-23 22:07:37 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 22:07:41 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-23 22:07:46 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 22:07:50 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-23 22:07:55 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 22:08:02 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-23 22:08:01 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 22:08:06 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-23 22:08:09 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 22:08:19 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-23 22:08:18 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

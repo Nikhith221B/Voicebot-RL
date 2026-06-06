@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 47a3830c-3b18-a334-1639-d36d188a1425
+============================================================
+
+[2026-05-25 08:29:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-25 08:29:06 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-25 08:29:05 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-25 08:29:13 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 08:29:11 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-25 08:29:14 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-25 08:29:19 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-25 08:29:24 UTC]  CUSTOMER    : go on.
+
+[2026-05-25 08:29:23 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-25 08:29:30 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-25 08:29:31 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-25 08:29:35 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-25 08:29:39 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 08:29:47 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-25 08:29:47 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-25 08:29:49 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-25 08:29:54 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 08:30:00 UTC]  CUSTOMER    : I'm not sure about this. this.
+
+[2026-05-25 08:30:01 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-25 08:30:06 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-25 08:30:11 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-25 08:30:12 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-25 08:30:16 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

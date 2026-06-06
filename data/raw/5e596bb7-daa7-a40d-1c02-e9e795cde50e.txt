@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 5e596bb7-daa7-a40d-1c02-e9e795cde50e
+============================================================
+
+[2026-05-26 23:24:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-26 23:24:08 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-26 23:24:10 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-26 23:24:16 UTC]  CUSTOMER    : Okay.
+
+[2026-05-26 23:24:15 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-26 23:24:23 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-26 23:24:23 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-26 23:24:26 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-26 23:24:28 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-26 23:24:31 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-26 23:24:35 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-26 23:24:42 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-26 23:24:45 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-26 23:24:47 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-26 23:24:53 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-26 23:24:58 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-26 23:24:59 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-26 23:25:08 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-26 23:25:06 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-26 23:25:11 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-26 23:25:10 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-26 23:25:19 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-26 23:25:15 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

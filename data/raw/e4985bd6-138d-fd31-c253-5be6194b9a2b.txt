@@ -1,0 +1,66 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : e4985bd6-138d-fd31-c253-5be6194b9a2b
+============================================================
+
+[2026-05-22 08:55:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-22 08:55:09 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-22 08:55:07 UTC]  AI ASSISTANT : We have DAMAC Islands, a really strong option on this corridor. Interested?
+
+[2026-05-22 08:55:14 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-22 08:55:16 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-22 08:55:21 UTC]  CUSTOMER    : sells the same thing.
+
+[2026-05-22 08:55:23 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-22 08:55:32 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-22 08:55:32 UTC]  AI ASSISTANT : So DAMAC Islands is a great option right now - would you like to know more?
+
+[2026-05-22 08:55:40 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-22 08:55:36 UTC]  AI ASSISTANT : No, no, we're completely different from the others.
+
+[2026-05-22 08:55:39 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-22 08:55:46 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-22 08:55:53 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-22 08:55:55 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-22 08:56:00 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-22 08:56:04 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-22 08:56:12 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-22 08:56:12 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-22 08:56:19 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-22 08:56:20 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-22 08:56:23 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-22 08:56:29 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-22 08:56:30 UTC]  CUSTOMER    : But how are you from others?
+
+[2026-05-22 08:56:36 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-22 08:56:41 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-22 08:56:43 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-22 08:56:45 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-22 08:56:48 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (29 messages)
+============================================================

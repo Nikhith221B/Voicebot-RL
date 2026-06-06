@@ -1,0 +1,26 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : cbe22592-91b7-f10c-681a-63f21fd4a05e
+============================================================
+
+[2026-05-29 20:06:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-29 20:06:11 UTC]  CUSTOMER    : Tomorrow morning, after 10.
+
+[2026-05-29 20:06:11 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-29 20:06:16 UTC]  CUSTOMER    : Tomorrow morning, morning, after
+
+[2026-05-29 20:06:18 UTC]  AI ASSISTANT : What type of property are you lAnd what's your budget range for this?
+
+[2026-05-29 20:06:21 UTC]  CUSTOMER    : अभी टाइम नहीं है।
+
+[2026-05-29 20:06:25 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 20:06:34 UTC]  CUSTOMER    : अभी टाइम नहीं है।
+
+[2026-05-29 20:06:32 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (9 messages)
+============================================================

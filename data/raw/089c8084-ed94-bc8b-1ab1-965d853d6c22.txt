@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 089c8084-ed94-bc8b-1ab1-965d853d6c22
+============================================================
+
+[2026-05-25 17:51:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-25 17:51:05 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-25 17:51:10 UTC]  AI ASSISTANT : We have the Sector 65 towers, a really strong option on this corridor. Interested?
+
+[2026-05-25 17:51:18 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-25 17:51:19 UTC]  AI ASSISTANT : We have the Sector 65 towers, a really stWhich location are you interested in?
+
+[2026-05-25 17:51:27 UTC]  CUSTOMER    : तेरा भरोसा नहीं नहीं है मुझे।
+
+[2026-05-25 17:51:28 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-25 17:51:35 UTC]  CUSTOMER    : Yes, tell
+
+[2026-05-25 17:51:37 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 17:51:40 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-25 17:51:45 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-25 17:51:54 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-25 17:51:53 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one peAnd what's your budget range for this?
+
+[2026-05-25 17:51:59 UTC]  CUSTOMER    : I'm not sure about
+
+[2026-05-25 17:51:59 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-25 17:52:06 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-25 17:52:09 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 17:52:17 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-25 17:52:17 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-25 17:52:26 UTC]  CUSTOMER    : Okay, sounds sounds interesting.
+
+[2026-05-25 17:52:24 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 17:52:32 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-25 17:52:31 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

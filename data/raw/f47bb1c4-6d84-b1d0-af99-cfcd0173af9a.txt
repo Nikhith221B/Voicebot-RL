@@ -1,0 +1,26 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : f47bb1c4-6d84-b1d0-af99-cfcd0173af9a
+============================================================
+
+[2026-05-29 08:14:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-29 08:14:03 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-29 08:14:09 UTC]  AI ASSISTANT : We have DAMAC Islands, a really strong option on this corridor. Interested?
+
+[2026-05-29 08:14:15 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-29 08:14:17 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 08:14:24 UTC]  CUSTOMER    : Everyone sells the same
+
+[2026-05-29 08:14:26 UTC]  AI ASSISTANT : No worries - when's a better time? I'll set a reminder to call back.
+
+[2026-05-29 08:14:31 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-29 08:14:32 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (9 messages)
+============================================================

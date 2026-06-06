@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : aaecb404-0c62-1b71-e67c-d65a101d92ee
+============================================================
+
+[2026-05-29 02:28:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-29 02:28:08 UTC]  CUSTOMER    : Okay.
+
+[2026-05-29 02:28:07 UTC]  AI ASSISTANT : We have Royal Residences on Golf Course Road, a really strong option on this corridor. Interested?
+
+[2026-05-29 02:28:09 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-29 02:28:14 UTC]  AI ASSISTANT : We have Royal Residences on Golf Course Road, a rAnd what's your budget range for this?
+
+[2026-05-29 02:28:22 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-29 02:28:22 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-29 02:28:30 UTC]  CUSTOMER    : Okay.
+
+[2026-05-29 02:28:33 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 02:28:40 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-29 02:28:41 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 02:28:50 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-29 02:28:51 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 02:28:57 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-29 02:28:59 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-29 02:29:07 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-29 02:29:04 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 02:29:08 UTC]  CUSTOMER    : हाँ हाँ जी, बताइए।
+
+[2026-05-29 02:29:15 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-29 02:29:24 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-29 02:29:22 UTC]  AI ASSISTANT : Great - I can have someone get in touch with the details. Shall I?
+
+[2026-05-29 02:29:32 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-29 02:29:32 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

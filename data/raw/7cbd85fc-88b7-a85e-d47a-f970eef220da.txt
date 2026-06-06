@@ -1,0 +1,62 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 7cbd85fc-88b7-a85e-d47a-f970eef220da
+============================================================
+
+[2026-05-22 14:01:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-22 14:01:03 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-22 14:01:06 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-22 14:01:15 UTC]  CUSTOMER    : Okay.
+
+[2026-05-22 14:01:14 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 14:01:21 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-22 14:01:21 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 14:01:26 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-22 14:01:25 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-22 14:01:36 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-22 14:01:32 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 14:01:39 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-22 14:01:37 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-22 14:01:39 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-22 14:01:42 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 14:01:49 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-22 14:01:49 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-22 14:01:56 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-22 14:01:56 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 14:02:03 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-22 14:02:00 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-22 14:02:09 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-22 14:02:07 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 14:02:15 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-22 14:02:13 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-22 14:02:15 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-22 14:02:17 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (27 messages)
+============================================================

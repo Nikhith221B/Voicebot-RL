@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 72d2178f-cc0e-2dd4-c8f1-edd7216ff9a5
+============================================================
+
+[2026-05-22 16:56:00 UTC]  AI ASSISTANT : Hello! This is Rohan. Do you have a quick minute?
+
+[2026-05-22 16:56:08 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-22 16:56:07 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-22 16:56:15 UTC]  CUSTOMER    : What is this meanwhile?
+
+[2026-05-22 16:56:11 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 16:56:21 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 16:56:20 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 16:56:31 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 16:56:31 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 16:56:37 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 16:56:38 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-22 16:56:45 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-22 16:56:49 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 16:56:52 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 16:56:59 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 16:57:04 UTC]  CUSTOMER    : Okay.
+
+[2026-05-22 16:57:03 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 16:57:09 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 16:57:10 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 16:57:12 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 16:57:18 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-22 16:57:25 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-22 16:57:22 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

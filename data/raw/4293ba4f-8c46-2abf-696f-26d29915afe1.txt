@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 4293ba4f-8c46-2abf-696f-26d29915afe1
+============================================================
+
+[2026-05-20 19:48:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-20 19:48:04 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-20 19:48:05 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-20 19:48:15 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-20 19:48:13 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-20 19:48:22 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-20 19:48:20 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-20 19:48:24 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-20 19:48:26 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-20 19:48:35 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-20 19:48:33 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-20 19:48:41 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-20 19:48:40 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-20 19:48:43 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-20 19:48:48 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-20 19:48:51 UTC]  CUSTOMER    : I'm not sure sure about this.
+
+[2026-05-20 19:48:54 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-20 19:48:55 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-20 19:49:01 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-20 19:49:03 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-20 19:49:08 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

@@ -1,0 +1,58 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : af3a6488-2be6-d5db-1921-fc7658e3c13e
+============================================================
+
+[2026-05-27 06:41:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-27 06:41:09 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-27 06:41:06 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-27 06:41:17 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-27 06:41:16 UTC]  AI ASSISTANT : You'd earlier shown interest in proFair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 06:41:26 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-27 06:41:25 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 06:41:30 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-27 06:41:31 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 06:41:34 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-27 06:41:37 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 06:41:42 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-27 06:41:44 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-27 06:41:49 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-27 06:41:51 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 06:42:01 UTC]  CUSTOMER    : Okay, that sounds interesting. interesting.
+
+[2026-05-27 06:42:01 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-27 06:42:12 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-27 06:42:12 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 06:42:20 UTC]  CUSTOMER    : हाँ बताइए।
+
+[2026-05-27 06:42:17 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 06:42:22 UTC]  CUSTOMER    : Everyone sells the thing.
+
+[2026-05-27 06:42:22 UTC]  AI ASSISTANT : Totally fine, I'll call you back at a better time. When suits you?
+
+[2026-05-27 06:42:24 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-27 06:42:28 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (25 messages)
+============================================================

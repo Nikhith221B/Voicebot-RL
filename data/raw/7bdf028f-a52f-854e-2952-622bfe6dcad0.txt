@@ -1,0 +1,58 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 7bdf028f-a52f-854e-2952-622bfe6dcad0
+============================================================
+
+[2026-05-23 06:04:00 UTC]  AI ASSISTANT : Hello! This is Rohan. Do you have a quick minute?
+
+[2026-05-23 06:04:06 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 06:04:07 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 06:04:12 UTC]  CUSTOMER    : not sure about this.
+
+[2026-05-23 06:04:13 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 06:04:18 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 06:04:20 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-23 06:04:25 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-23 06:04:28 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 06:04:36 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 06:04:35 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 06:04:42 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-23 06:04:43 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 06:04:50 UTC]  CUSTOMER    : Okay.
+
+[2026-05-23 06:04:54 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-23 06:05:02 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-23 06:05:05 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-23 06:05:10 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-23 06:05:14 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 06:05:24 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-23 06:05:20 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-23 06:05:28 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-23 06:05:28 UTC]  AI ASSISTANT : We have the Sector 65 towers, a really strong option on this corridor. Interested?
+
+[2026-05-23 06:05:34 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 06:05:35 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (25 messages)
+============================================================

@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 4385c785-ba64-c67d-bf1b-95b04f7d4924
+============================================================
+
+[2026-05-28 09:04:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-28 09:04:03 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-28 09:04:06 UTC]  AI ASSISTANT : So Royal Residences on Golf Course Road is a great option right now - would you like to know more?
+
+[2026-05-28 09:04:14 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-28 09:04:15 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-28 09:04:22 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-28 09:04:22 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-28 09:04:31 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-28 09:04:28 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-28 09:04:34 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-28 09:04:35 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-28 09:04:39 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-28 09:04:45 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-28 09:04:50 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-28 09:04:52 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-28 09:05:02 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-28 09:04:59 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-28 09:05:09 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-28 09:05:07 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-28 09:05:09 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-28 09:05:14 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-28 09:05:18 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-28 09:05:21 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

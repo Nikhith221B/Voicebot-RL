@@ -1,0 +1,18 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : ae1ba263-aaa1-5736-d6d3-c8e1d80ac8c1
+============================================================
+
+[2026-05-20 07:44:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-20 07:44:03 UTC]  CUSTOMER    : Stop calling me.
+
+[2026-05-20 07:44:08 UTC]  AI ASSISTANT : No worries - if you're not interested right now, that's fine. Have a nice day.
+
+[2026-05-20 07:44:15 UTC]  CUSTOMER    : बकवास बंद कर।
+
+[2026-05-20 07:44:16 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (5 messages)
+============================================================

@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 6abb1567-4d7d-56fe-3230-d6aca1de5a83
+============================================================
+
+[2026-05-26 08:30:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-26 08:30:08 UTC]  CUSTOMER    : Okay.
+
+[2026-05-26 08:30:08 UTC]  AI ASSISTANT : Hello! This is Riya. Do And what's your budget range for this?
+
+[2026-05-26 08:30:13 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-26 08:30:18 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 08:30:28 UTC]  CUSTOMER    : Yes, me.
+
+[2026-05-26 08:30:24 UTC]  AI ASSISTANT : And what's your budAnd what's your budget range for this?
+
+[2026-05-26 08:30:28 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-26 08:30:33 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-26 08:30:37 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-26 08:30:42 UTC]  AI ASSISTANT : So DAMAC Islands is a great option right now - would you like to know more?
+
+[2026-05-26 08:30:46 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-26 08:30:50 UTC]  AI ASSISTANT : We have DAMAC Islands, a really strong option on this corridor. Interested?
+
+[2026-05-26 08:30:57 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-26 08:30:56 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-26 08:31:01 UTC]  CUSTOMER    : हाँ बताइए।
+
+[2026-05-26 08:31:03 UTC]  AI ASSISTANT : And what's your budGreat - I can have someone get in touch with the details. Shall I?
+
+[2026-05-26 08:31:08 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-26 08:31:14 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : b0b53cb8-46e1-f97f-a30c-0a6a6235de37
+============================================================
+
+[2026-05-25 08:58:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-25 08:58:05 UTC]  CUSTOMER    : Hello? Hello?
+
+[2026-05-25 08:58:04 UTC]  AI ASSISTANT : So Royal Residences on Golf Course Road is a great option right now - would you like to know more?
+
+[2026-05-25 08:58:13 UTC]  CUSTOMER    : Hello?
+
+[2026-05-25 08:58:13 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-25 08:58:16 UTC]  CUSTOMER    : ...
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

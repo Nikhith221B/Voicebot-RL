@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : c390b3e1-e461-7dc7-8fe0-f8b30408105d
+============================================================
+
+[2026-05-29 08:58:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-29 08:58:09 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-29 08:58:07 UTC]  AI ASSISTANT : Hello! This is Riya. Do You filled out a form about property options, so I wanted to check in.
+
+[2026-05-29 08:58:11 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 08:58:17 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-29 08:58:22 UTC]  CUSTOMER    : Okay, that that sounds interesting. interesting.
+
+[2026-05-29 08:58:27 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-29 08:58:29 UTC]  CUSTOMER    : Yes, tell tell me.
+
+[2026-05-29 08:58:33 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-29 08:58:39 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-29 08:58:43 UTC]  AI ASSISTANT : What type of property are you lThat's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-29 08:58:47 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-29 08:58:52 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 08:59:02 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-29 08:59:00 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-29 08:59:08 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-29 08:59:06 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-29 08:59:13 UTC]  CUSTOMER    : तेरा भरोसा नहीं है
+
+[2026-05-29 08:59:10 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

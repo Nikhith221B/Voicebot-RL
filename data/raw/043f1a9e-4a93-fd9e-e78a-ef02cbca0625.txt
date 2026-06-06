@@ -1,0 +1,62 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 043f1a9e-4a93-fd9e-e78a-ef02cbca0625
+============================================================
+
+[2026-05-27 03:47:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-27 03:47:02 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-27 03:47:05 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-27 03:47:07 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-27 03:47:10 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 03:47:18 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-27 03:47:19 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 03:47:23 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-27 03:47:27 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-27 03:47:30 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-27 03:47:31 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 03:47:33 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-27 03:47:36 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-27 03:47:41 UTC]  CUSTOMER    : I'm not sure about
+
+[2026-05-27 03:47:40 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 03:47:47 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 03:47:47 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-27 03:47:49 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-27 03:47:53 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 03:48:00 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 03:47:58 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-27 03:48:03 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-27 03:48:08 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 03:48:11 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-27 03:48:17 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-27 03:48:28 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-27 03:48:24 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (27 messages)
+============================================================

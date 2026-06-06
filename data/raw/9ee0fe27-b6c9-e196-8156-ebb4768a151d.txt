@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 9ee0fe27-b6c9-e196-8156-ebb4768a151d
+============================================================
+
+[2026-05-25 19:53:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-25 19:53:08 UTC]  CUSTOMER    : Who is this?
+
+[2026-05-25 19:53:08 UTC]  AI ASSISTANT : We have the Sector 65 towers, a really strong option on this corridor. Interested?
+
+[2026-05-25 19:53:15 UTC]  CUSTOMER    : Hello? Hello?
+
+[2026-05-25 19:53:17 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-25 19:53:19 UTC]  CUSTOMER    : Hello? Hello?
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

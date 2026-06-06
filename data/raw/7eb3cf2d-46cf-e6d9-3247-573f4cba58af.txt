@@ -1,0 +1,58 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 7eb3cf2d-46cf-e6d9-3247-573f4cba58af
+============================================================
+
+[2026-05-25 06:44:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-25 06:44:10 UTC]  CUSTOMER    : Okay.
+
+[2026-05-25 06:44:09 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-25 06:44:13 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-25 06:44:15 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-25 06:44:21 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 06:44:23 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-25 06:44:29 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 06:44:30 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-25 06:44:34 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 06:44:38 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-25 06:44:41 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 06:44:44 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-25 06:44:47 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-25 06:44:50 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-25 06:44:57 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 06:44:57 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-25 06:45:00 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-25 06:45:05 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 06:45:09 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-25 06:45:11 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-25 06:45:19 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-25 06:45:16 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-25 06:45:22 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-25 06:45:21 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (25 messages)
+============================================================

@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 01bab751-ff57-7e00-fdd8-45745a273c51
+============================================================
+
+[2026-05-24 10:06:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-24 10:06:10 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-24 10:06:09 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-24 10:06:18 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-24 10:06:16 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-24 10:06:19 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-24 10:06:25 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-24 10:06:31 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-24 10:06:35 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-24 10:06:42 UTC]  CUSTOMER    : Okay, that interesting.
+
+[2026-05-24 10:06:45 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-24 10:06:49 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-24 10:06:53 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-24 10:07:00 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-24 10:07:02 UTC]  AI ASSISTANT : What type of property are you lSo Royal Residences on Golf Course Road is a great option right now - would you like to know more?
+
+[2026-05-24 10:07:11 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-24 10:07:12 UTC]  AI ASSISTANT : So Royal Residences on Golf Course Road is a great option right now - would you like to know more?
+
+[2026-05-24 10:07:19 UTC]  CUSTOMER    : tell me.
+
+[2026-05-24 10:07:21 UTC]  AI ASSISTANT : Great - I can have someone get in touch with the details. Shall I?
+
+[2026-05-24 10:07:28 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-24 10:07:25 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

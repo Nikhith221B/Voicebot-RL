@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : da55db16-face-5920-fc95-256d56a4af66
+============================================================
+
+[2026-05-28 06:27:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-28 06:27:06 UTC]  CUSTOMER    : ...
+
+[2026-05-28 06:27:07 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-28 06:27:11 UTC]  CUSTOMER    : ...
+
+[2026-05-28 06:27:16 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-28 06:27:24 UTC]  CUSTOMER    : Hello? Hello?
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

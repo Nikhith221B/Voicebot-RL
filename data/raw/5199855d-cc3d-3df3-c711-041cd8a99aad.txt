@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 5199855d-cc3d-3df3-c711-041cd8a99aad
+============================================================
+
+[2026-05-28 16:58:00 UTC]  AI ASSISTANT : Hello! This is Rohan. Do you have a quick minute?
+
+[2026-05-28 16:58:10 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-28 16:58:08 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-28 16:58:14 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-28 16:58:15 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-28 16:58:23 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 16:58:21 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-28 16:58:28 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-28 16:58:28 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-28 16:58:34 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-28 16:58:36 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-28 16:58:43 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-28 16:58:45 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-28 16:58:47 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 16:58:49 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-28 16:58:54 UTC]  CUSTOMER    : Okay.
+
+[2026-05-28 16:58:58 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-28 16:59:02 UTC]  CUSTOMER    : तेरा भरोसा है
+
+[2026-05-28 16:59:04 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-28 16:59:08 UTC]  CUSTOMER    : Okay.
+
+[2026-05-28 16:59:12 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-28 16:59:16 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-28 16:59:20 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

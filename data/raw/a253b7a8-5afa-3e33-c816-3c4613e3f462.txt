@@ -1,0 +1,46 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : a253b7a8-5afa-3e33-c816-3c4613e3f462
+============================================================
+
+[2026-05-25 09:54:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-25 09:54:07 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 09:54:09 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-25 09:54:17 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-25 09:54:17 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 09:54:25 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-25 09:54:24 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-25 09:54:31 UTC]  CUSTOMER    : tell me.
+
+[2026-05-25 09:54:34 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-25 09:54:38 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-25 09:54:43 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-25 09:54:44 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-25 09:54:48 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-25 09:54:55 UTC]  CUSTOMER    : Okay, that interesting.
+
+[2026-05-25 09:54:56 UTC]  AI ASSISTANT : We have DAMAC Islands, a really strong option on this corridor. Interested?
+
+[2026-05-25 09:55:03 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-25 09:55:03 UTC]  AI ASSISTANT : Based on this, would you like a specialist to contact you with options?
+
+[2026-05-25 09:55:13 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-25 09:55:12 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (19 messages)
+============================================================

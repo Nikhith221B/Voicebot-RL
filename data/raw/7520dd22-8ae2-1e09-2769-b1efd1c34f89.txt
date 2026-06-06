@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 7520dd22-8ae2-1e09-2769-b1efd1c34f89
+============================================================
+
+[2026-05-29 06:21:00 UTC]  AI ASSISTANT : Hello! This is Arya. Do you have a quick minute?
+
+[2026-05-29 06:21:04 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 06:21:09 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-29 06:21:17 UTC]  CUSTOMER    : Okay.
+
+[2026-05-29 06:21:18 UTC]  AI ASSISTANT : You'd earlier shown interest in proFair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-29 06:21:22 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-29 06:21:24 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-29 06:21:29 UTC]  CUSTOMER    : Okay.
+
+[2026-05-29 06:21:33 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-29 06:21:39 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 06:21:43 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-29 06:21:51 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-29 06:21:52 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-29 06:21:56 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 06:21:59 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-29 06:22:04 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-29 06:22:09 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-29 06:22:15 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 06:22:16 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-29 06:22:24 UTC]  CUSTOMER    : Okay.
+
+[2026-05-29 06:22:23 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

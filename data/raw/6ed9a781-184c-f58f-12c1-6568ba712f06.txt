@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 6ed9a781-184c-f58f-12c1-6568ba712f06
+============================================================
+
+[2026-05-21 14:43:00 UTC]  AI ASSISTANT : Hi Rohan here - is this a good time to talk?
+
+[2026-05-21 14:43:03 UTC]  CUSTOMER    : ...
+
+[2026-05-21 14:43:07 UTC]  AI ASSISTANT : We have Westin Residency, a really strong option on this corridor. Interested?
+
+[2026-05-21 14:43:11 UTC]  CUSTOMER    : ...
+
+[2026-05-21 14:43:15 UTC]  AI ASSISTANT : We have Westin Residency, a really stroWhat type of property are you looking for - apartment or villa?
+
+[2026-05-21 14:43:20 UTC]  CUSTOMER    : Hello? Hello?
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

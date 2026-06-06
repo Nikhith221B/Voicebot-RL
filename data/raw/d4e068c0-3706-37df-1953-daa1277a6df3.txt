@@ -1,0 +1,30 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : d4e068c0-3706-37df-1953-daa1277a6df3
+============================================================
+
+[2026-05-26 16:51:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-26 16:51:07 UTC]  CUSTOMER    : Okay.
+
+[2026-05-26 16:51:06 UTC]  AI ASSISTANT : So Royal Residences on Golf Course Road is a great option right now - would you like to know more?
+
+[2026-05-26 16:51:11 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-26 16:51:17 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-26 16:51:21 UTC]  CUSTOMER    : What is this meanwhile?
+
+[2026-05-26 16:51:24 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-26 16:51:33 UTC]  CUSTOMER    : समझ में नहीं आया।
+
+[2026-05-26 16:51:30 UTC]  AI ASSISTANT : So Royal Residences on Golf Course Road is a great option right now - would you like to know more?
+
+[2026-05-26 16:51:40 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-26 16:51:39 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (11 messages)
+============================================================

@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 7a8f9601-0c77-d347-1184-7237fbf34e3d
+============================================================
+
+[2026-05-28 02:34:00 UTC]  AI ASSISTANT : Hello! This is Anant. Do you have a quick minute?
+
+[2026-05-28 02:34:09 UTC]  CUSTOMER    : Okay.
+
+[2026-05-28 02:34:06 UTC]  AI ASSISTANT : So the Sector 65 towers is a great option right now - would you like to know more?
+
+[2026-05-28 02:34:12 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 02:34:12 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-28 02:34:16 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-28 02:34:21 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-28 02:34:23 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-28 02:34:25 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-28 02:34:31 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 02:34:30 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-28 02:34:36 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-28 02:34:37 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-28 02:34:43 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-28 02:34:44 UTC]  AI ASSISTANT : That's not really an issue, let's move on.
+
+[2026-05-28 02:34:47 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-28 02:34:49 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-28 02:34:56 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-28 02:34:53 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-28 02:34:58 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-28 02:35:00 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-28 02:35:06 UTC]  CUSTOMER    : Okay.
+
+[2026-05-28 02:35:11 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

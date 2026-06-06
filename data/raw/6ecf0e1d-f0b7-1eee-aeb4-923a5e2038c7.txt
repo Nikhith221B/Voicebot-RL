@@ -1,0 +1,18 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 6ecf0e1d-f0b7-1eee-aeb4-923a5e2038c7
+============================================================
+
+[2026-05-24 18:36:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-24 18:36:10 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-24 18:36:10 UTC]  AI ASSISTANT : Totally fine, I'll call you back at a better time. When suits you?
+
+[2026-05-24 18:36:13 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-24 18:36:16 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (5 messages)
+============================================================

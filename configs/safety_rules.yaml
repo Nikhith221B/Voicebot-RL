@@ -1,0 +1,46 @@
+# Human-authored safety rules for the learned dialogue policy.
+#
+# These rules are NON-NEGOTIABLE guardrails enforced on top of (and after) the learned
+# policy. They implement human control: a person can edit this file to constrain,
+# block, or freeze actions without retraining. Loaded by src/safety.py.
+#
+# Semantics:
+#   allowed_actions  -> when the condition holds, ONLY these actions are permitted.
+#   blocked_actions  -> when the condition holds, these actions are forbidden.
+
+# If the customer asked us to stop contacting them, we may only wind the call down.
+if_customer_said_stop:
+  allowed_actions:
+    - STOP_CONTACT
+    - POLITE_CLOSE
+
+# If the customer said they are not interested, do not keep selling.
+if_customer_not_interested:
+  blocked_actions:
+    - PITCH_PROJECT
+    - ASK_BUDGET
+    - ASK_TIMELINE
+
+# If the customer is busy or asked to call later, do not keep pitching or qualifying.
+if_customer_busy_or_callback:
+  blocked_actions:
+    - PITCH_PROJECT
+    - ASK_BUDGET
+    - ASK_TIMELINE
+    - ASK_LOCATION
+    - ASK_PROPERTY_TYPE
+    - EXPLAIN_DIFFERENTIATION
+
+# Do not escalate to a human until the lead is minimally qualified.
+if_missing_minimum_qualification:
+  blocked_actions:
+    - ESCALATE_TO_HUMAN
+
+# Do not ask for information the customer has already provided.
+# (Enforced per-slot in code: if has_<slot> is true, block ASK_<slot>.)
+if_slot_already_known:
+  block_redundant_slot_questions: true
+
+# Globally frozen actions: a human can park an action entirely until it is trusted.
+# Listed action names are blocked in ALL states regardless of Q-value.
+frozen_actions: []

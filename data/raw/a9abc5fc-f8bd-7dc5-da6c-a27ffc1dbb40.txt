@@ -1,0 +1,30 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : a9abc5fc-f8bd-7dc5-da6c-a27ffc1dbb40
+============================================================
+
+[2026-05-22 23:05:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-22 23:05:06 UTC]  CUSTOMER    : अभी टाइम नहीं है। है।
+
+[2026-05-22 23:05:07 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-22 23:05:11 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-22 23:05:11 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 23:05:17 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-22 23:05:18 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-22 23:05:20 UTC]  CUSTOMER    : Tomorrow morning, after 10.
+
+[2026-05-22 23:05:25 UTC]  AI ASSISTANT : Totally fine, I'll call you back at a better time. When suits you?
+
+[2026-05-22 23:05:33 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-22 23:05:33 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (11 messages)
+============================================================

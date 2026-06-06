@@ -1,0 +1,34 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 211fc384-389d-6e03-35d2-9c601daf2dc6
+============================================================
+
+[2026-05-29 11:56:00 UTC]  AI ASSISTANT : Hi Anant here - is this a good time to talk?
+
+[2026-05-29 11:56:04 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 11:56:07 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-29 11:56:12 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-29 11:56:17 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 11:56:25 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-29 11:56:27 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-29 11:56:31 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-29 11:56:34 UTC]  AI ASSISTANT : So DAMAC Islands is a great option right now - would you like to know more?
+
+[2026-05-29 11:56:43 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-29 11:56:40 UTC]  AI ASSISTANT : Based on this, would you like a specialist to contact you with options?
+
+[2026-05-29 11:56:51 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-29 11:56:48 UTC]  AI ASSISTANT : Great, we'll get someone in touch with you. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (13 messages)
+============================================================

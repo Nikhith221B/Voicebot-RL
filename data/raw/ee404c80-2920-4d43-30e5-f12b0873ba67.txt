@@ -1,0 +1,50 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : ee404c80-2920-4d43-30e5-f12b0873ba67
+============================================================
+
+[2026-05-20 21:10:00 UTC]  AI ASSISTANT : Hello! This is Arya. Do you have a quick minute?
+
+[2026-05-20 21:10:07 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-20 21:10:08 UTC]  AI ASSISTANT : So Royal Residences on Golf Course Road is a great option right now - would you like to know more?
+
+[2026-05-20 21:10:12 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-20 21:10:14 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-20 21:10:16 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-20 21:10:20 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-20 21:10:23 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-20 21:10:26 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-20 21:10:31 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-20 21:10:36 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-20 21:10:45 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-20 21:10:43 UTC]  AI ASSISTANT : Let me repeat thaWhich location are you interested in?
+
+[2026-05-20 21:10:53 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-20 21:10:54 UTC]  AI ASSISTANT : No, no, we're completely different from the others.
+
+[2026-05-20 21:11:04 UTC]  CUSTOMER    : Everyone sells the thing.
+
+[2026-05-20 21:11:02 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-20 21:11:12 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-20 21:11:08 UTC]  AI ASSISTANT : What's your timeWhat's your timeline for buying?
+
+[2026-05-20 21:11:14 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-20 21:11:15 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (21 messages)
+============================================================

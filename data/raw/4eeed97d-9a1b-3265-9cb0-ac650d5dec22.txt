@@ -1,0 +1,20 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 4eeed97d-9a1b-3265-9cb0-ac650d5dec22
+============================================================
+
+[2026-05-24 07:57:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-24 07:57:08 UTC]  CUSTOMER    : Who is this?
+
+[2026-05-24 07:57:07 UTC]  AI ASSISTANT : We have Royal Residences on Golf Course Road, a really strong option on this corridor. Interested?
+
+[2026-05-24 07:57:11 UTC]  CUSTOMER    : Who is this?
+
+[2026-05-24 07:57:14 UTC]  AI ASSISTANT : We have Royal Residences on Golf Course Road, a rSure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-24 07:57:20 UTC]  CUSTOMER    : ...
+
+============================================================
+END OF TRANSCRIPT  (6 messages)
+============================================================

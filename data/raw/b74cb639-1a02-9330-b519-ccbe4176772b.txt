@@ -1,0 +1,42 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : b74cb639-1a02-9330-b519-ccbe4176772b
+============================================================
+
+[2026-05-29 08:37:00 UTC]  AI ASSISTANT : Hello! This is Anant. Do you have a quick minute?
+
+[2026-05-29 08:37:05 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 08:37:10 UTC]  AI ASSISTANT : We have the Sector 65 towers, a really strong option on this corridor. Interested?
+
+[2026-05-29 08:37:19 UTC]  CUSTOMER    : Everyone Everyone sells the same same thing.
+
+[2026-05-29 08:37:19 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 08:37:21 UTC]  CUSTOMER    : What? Can you explain explain that again?
+
+[2026-05-29 08:37:25 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-29 08:37:31 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-29 08:37:32 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 08:37:42 UTC]  CUSTOMER    : What is this meanwhile?
+
+[2026-05-29 08:37:41 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-29 08:37:46 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 08:37:48 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 08:37:52 UTC]  CUSTOMER    : But how are you different different from others?
+
+[2026-05-29 08:37:56 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-29 08:38:01 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-29 08:38:04 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (17 messages)
+============================================================

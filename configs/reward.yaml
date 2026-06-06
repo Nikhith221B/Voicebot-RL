@@ -1,0 +1,45 @@
+# Proxy reward configuration for the voicebot offline RL system.
+#
+# IMPORTANT: every value below is a *proxy* reward weight derived from assumptions
+# about what "good" dialogue behaviour looks like. None of it is ground truth — the
+# dataset contains no outcome, disposition, or sentiment labels. These weights are
+# loaded by src/reward.py and are kept in config so a
+# human can inspect and tune them without touching code (no magic numbers in code).
+
+# --- Per-turn positive reward components --------------------------------------------
+positive:
+  slot_filled_budget: 1.0
+  slot_filled_location: 1.0
+  slot_filled_property_type: 1.0
+  slot_filled_timeline: 1.0
+  callback_after_busy_or_request: 1.5
+  clarification_after_correction: 1.0
+  escalation_after_qualification: 2.0
+  polite_close_after_no_interest_or_stop: 1.0
+
+# --- Per-turn negative reward components --------------------------------------------
+negative:
+  repeated_same_action: -0.8
+  repeated_same_question: -1.2
+  asked_known_slot: -1.0
+  pitch_after_not_interested: -2.0
+  pitch_after_stop_contact: -3.0
+  premature_escalation: -1.5
+  premature_close_with_interest: -1.5
+  ignored_stop_contact: -3.0
+  long_call_no_progress: -0.5
+
+# --- Terminal (call-level) reward components ----------------------------------------
+terminal:
+  successful_qualified_call: 3.0
+  callback_success: 2.0
+  unresolved_negative_end: -2.0
+  stop_contact_ignored: -4.0
+
+# --- Thresholds used by reward logic ------------------------------------------------
+thresholds:
+  # Minimum number of qualification slots filled before escalation is considered
+  # "qualified" rather than premature.
+  min_slots_for_qualification: 2
+  # Number of bot turns beyond which a call with no slot progress is "long, no progress".
+  long_call_turn_threshold: 8

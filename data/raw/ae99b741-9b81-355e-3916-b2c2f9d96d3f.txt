@@ -1,0 +1,26 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : ae99b741-9b81-355e-3916-b2c2f9d96d3f
+============================================================
+
+[2026-05-24 11:33:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-24 11:33:06 UTC]  CUSTOMER    : Okay.
+
+[2026-05-24 11:33:06 UTC]  AI ASSISTANT : So Westin Residency is a great option right now - would you like to know more?
+
+[2026-05-24 11:33:14 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-24 11:33:15 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-24 11:33:18 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-24 11:33:22 UTC]  AI ASSISTANT : And what's your budAnd what's your budget range for this?
+
+[2026-05-24 11:33:29 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-24 11:33:30 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (9 messages)
+============================================================

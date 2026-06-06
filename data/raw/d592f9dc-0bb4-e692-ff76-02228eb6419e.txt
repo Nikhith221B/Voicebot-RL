@@ -1,0 +1,62 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : d592f9dc-0bb4-e692-ff76-02228eb6419e
+============================================================
+
+[2026-05-27 03:54:00 UTC]  AI ASSISTANT : Hello! This is Arya. Do you have a quick minute?
+
+[2026-05-27 03:54:09 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-27 03:54:07 UTC]  AI ASSISTANT : You filled out a form about property options, so I wanted to check in.
+
+[2026-05-27 03:54:15 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-27 03:54:13 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 03:54:19 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-27 03:54:22 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-27 03:54:29 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-27 03:54:28 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-27 03:54:33 UTC]  CUSTOMER    : समझ में नहीं आया।
+
+[2026-05-27 03:54:39 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 03:54:48 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-27 03:54:45 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 03:54:50 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-27 03:54:53 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 03:54:56 UTC]  CUSTOMER    : Yes, tell me.
+
+[2026-05-27 03:54:57 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 03:54:59 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-27 03:55:05 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 03:55:12 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-27 03:55:16 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-27 03:55:25 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-27 03:55:25 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 03:55:31 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-27 03:55:32 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-27 03:55:37 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-27 03:55:39 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (27 messages)
+============================================================

@@ -1,0 +1,54 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 71403433-7942-c108-d711-b347eaa9d3e6
+============================================================
+
+[2026-05-28 18:54:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-28 18:54:05 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-28 18:54:10 UTC]  AI ASSISTANT : So the Sector 65 towers is a great option right now - would you like to know more?
+
+[2026-05-28 18:54:19 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-28 18:54:16 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-28 18:54:24 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-28 18:54:26 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-28 18:54:32 UTC]  CUSTOMER    : Okay.
+
+[2026-05-28 18:54:31 UTC]  AI ASSISTANT : What's your timeWe have the Sector 65 towers, a really strong option on this corridor. Interested?
+
+[2026-05-28 18:54:40 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 18:54:40 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-28 18:54:44 UTC]  CUSTOMER    : Okay.
+
+[2026-05-28 18:54:48 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-28 18:54:57 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-28 18:54:54 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-28 18:54:59 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 18:55:01 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-28 18:55:05 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-28 18:55:06 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-28 18:55:13 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-28 18:55:15 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-28 18:55:17 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-28 18:55:20 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (23 messages)
+============================================================

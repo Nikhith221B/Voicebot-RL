@@ -1,0 +1,30 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 8604efae-3658-efe2-83ee-faaa5dc5bace
+============================================================
+
+[2026-05-24 02:18:00 UTC]  AI ASSISTANT : Hi Arya here - is this a good time to talk?
+
+[2026-05-24 02:18:03 UTC]  CUSTOMER    : Okay.
+
+[2026-05-24 02:18:06 UTC]  AI ASSISTANT : We have Westin Residency, a really strong option on this corridor. Interested?
+
+[2026-05-24 02:18:13 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-24 02:18:11 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-24 02:18:20 UTC]  CUSTOMER    : समझ में नहीं आया।
+
+[2026-05-24 02:18:19 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-24 02:18:26 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-24 02:18:27 UTC]  AI ASSISTANT : Totally fine, I'll call you back at a better time. When suits you?
+
+[2026-05-24 02:18:31 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-24 02:18:34 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (11 messages)
+============================================================

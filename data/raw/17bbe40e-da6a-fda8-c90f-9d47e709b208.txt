@@ -1,0 +1,42 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 17bbe40e-da6a-fda8-c90f-9d47e709b208
+============================================================
+
+[2026-05-22 20:37:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-22 20:37:07 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-22 20:37:08 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-22 20:37:16 UTC]  CUSTOMER    : Okay.
+
+[2026-05-22 20:37:15 UTC]  AI ASSISTANT : That's not really an issue, let's move on.
+
+[2026-05-22 20:37:24 UTC]  CUSTOMER    : Everyone sells the same thing.
+
+[2026-05-22 20:37:23 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 20:37:24 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 20:37:28 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 20:37:31 UTC]  CUSTOMER    : Okay.
+
+[2026-05-22 20:37:37 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 20:37:47 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-22 20:37:47 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-22 20:37:56 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 20:37:55 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 20:38:02 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-22 20:38:06 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (17 messages)
+============================================================

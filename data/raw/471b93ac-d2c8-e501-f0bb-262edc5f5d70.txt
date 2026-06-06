@@ -1,0 +1,58 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 471b93ac-d2c8-e501-f0bb-262edc5f5d70
+============================================================
+
+[2026-05-22 08:39:00 UTC]  AI ASSISTANT : Hello! This is Arya. Do you have a quick minute?
+
+[2026-05-22 08:39:06 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 08:39:10 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-22 08:39:18 UTC]  CUSTOMER    : Okay.
+
+[2026-05-22 08:39:14 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-22 08:39:17 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-22 08:39:20 UTC]  AI ASSISTANT : And what's your budFair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 08:39:24 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-22 08:39:27 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-22 08:39:30 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-22 08:39:33 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 08:39:38 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-22 08:39:39 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-22 08:39:49 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-22 08:39:50 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-22 08:39:55 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-22 08:39:57 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-22 08:40:00 UTC]  CUSTOMER    : But how are you different different from others?
+
+[2026-05-22 08:40:03 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-22 08:40:07 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-22 08:40:09 UTC]  AI ASSISTANT : That's a fair concern, honestly. LWhat's your timeline for buying?
+
+[2026-05-22 08:40:11 UTC]  CUSTOMER    : But how are you different from others?
+
+[2026-05-22 08:40:15 UTC]  AI ASSISTANT : No worries - when's a better time? I'll set a reminder to call back.
+
+[2026-05-22 08:40:22 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-22 08:40:23 UTC]  AI ASSISTANT : Perfect, I'll set a reminder and call you back. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (25 messages)
+============================================================

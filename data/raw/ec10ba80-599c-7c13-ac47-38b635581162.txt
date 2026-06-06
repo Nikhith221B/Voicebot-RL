@@ -1,0 +1,30 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : ec10ba80-599c-7c13-ac47-38b635581162
+============================================================
+
+[2026-05-23 01:45:00 UTC]  AI ASSISTANT : Hello! This is Rohan. Do you have a quick minute?
+
+[2026-05-23 01:45:04 UTC]  CUSTOMER    : अभी टाइम नहीं है।
+
+[2026-05-23 01:45:10 UTC]  AI ASSISTANT : We have DAMAC Islands, a really strong option on this corridor. Interested?
+
+[2026-05-23 01:45:18 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-23 01:45:15 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-23 01:45:21 UTC]  CUSTOMER    : Not Not now, call me later.
+
+[2026-05-23 01:45:21 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-23 01:45:28 UTC]  CUSTOMER    : Not now, call me later.
+
+[2026-05-23 01:45:27 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-23 01:45:34 UTC]  CUSTOMER    : अभी टाइम नहीं है।
+
+[2026-05-23 01:45:35 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (11 messages)
+============================================================

@@ -1,0 +1,58 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : f4599cb5-0bef-815a-c2ae-fe040148b9bd
+============================================================
+
+[2026-05-27 02:46:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-27 02:46:08 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 02:46:08 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-27 02:46:10 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 02:46:15 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 02:46:24 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-27 02:46:25 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 02:46:27 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-27 02:46:29 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 02:46:32 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 02:46:38 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-27 02:46:43 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-27 02:46:46 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 02:46:54 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-27 02:46:52 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 02:46:58 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 02:47:00 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-27 02:47:03 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 02:47:08 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 02:47:12 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-27 02:47:15 UTC]  AI ASSISTANT : What's your timeline for buying?
+
+[2026-05-27 02:47:25 UTC]  CUSTOMER    : Okay.
+
+[2026-05-27 02:47:24 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-27 02:47:31 UTC]  CUSTOMER    : अच्छा।
+
+[2026-05-27 02:47:32 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (25 messages)
+============================================================

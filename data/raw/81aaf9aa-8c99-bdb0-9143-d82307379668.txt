@@ -1,0 +1,62 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 81aaf9aa-8c99-bdb0-9143-d82307379668
+============================================================
+
+[2026-05-23 06:19:00 UTC]  AI ASSISTANT : Hello! This is Riya. Do you have a quick minute?
+
+[2026-05-23 06:19:09 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 06:19:09 UTC]  AI ASSISTANT : You'd earlier shown interest in properties with us - just following up.
+
+[2026-05-23 06:19:18 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 06:19:17 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 06:19:28 UTC]  CUSTOMER    : Okay, that sounds interesting.
+
+[2026-05-23 06:19:28 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 06:19:32 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-23 06:19:37 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 06:19:42 UTC]  CUSTOMER    : sells the the same thing.
+
+[2026-05-23 06:19:44 UTC]  AI ASSISTANT : So Royal Residences on Golf Course Road is a great option right now - would you like to know more?
+
+[2026-05-23 06:19:49 UTC]  CUSTOMER    : हाँ।
+
+[2026-05-23 06:19:51 UTC]  AI ASSISTANT : We have Royal Residences on Golf Course Road, a rAnd what's your budget range for this?
+
+[2026-05-23 06:19:53 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-23 06:19:55 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 06:19:59 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-23 06:20:05 UTC]  AI ASSISTANT : Which location are you interested in?
+
+[2026-05-23 06:20:13 UTC]  CUSTOMER    : तेरा भरोसा नहीं है मुझे।
+
+[2026-05-23 06:20:16 UTC]  AI ASSISTANT : That's a fair concern, honestly. Let me explain how we're different.
+
+[2026-05-23 06:20:19 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-23 06:20:21 UTC]  AI ASSISTANT : That's a fair concern, honestly. LWhich location are you interested in?
+
+[2026-05-23 06:20:24 UTC]  CUSTOMER    : I'm not sure about this.
+
+[2026-05-23 06:20:29 UTC]  AI ASSISTANT : Fair point, I get that a lot - totally understand the skepticism.
+
+[2026-05-23 06:20:38 UTC]  CUSTOMER    : Yes, go on.
+
+[2026-05-23 06:20:37 UTC]  AI ASSISTANT : What type of property are you looking for - apartment or villa?
+
+[2026-05-23 06:20:46 UTC]  CUSTOMER    : But But how are you different from others?
+
+[2026-05-23 06:20:48 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (27 messages)
+============================================================

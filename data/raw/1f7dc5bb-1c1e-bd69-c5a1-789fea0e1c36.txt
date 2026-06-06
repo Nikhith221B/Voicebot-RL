@@ -1,0 +1,70 @@
+============================================================
+CALL TRANSCRIPT
+Call SID : 1f7dc5bb-1c1e-bd69-c5a1-789fea0e1c36
+============================================================
+
+[2026-05-29 13:48:00 UTC]  AI ASSISTANT : Hi Riya here - is this a good time to talk?
+
+[2026-05-29 13:48:10 UTC]  CUSTOMER    : Hmm.
+
+[2026-05-29 13:48:07 UTC]  AI ASSISTANT : We have Royal Residences on Golf Course Road, a really strong option on this corridor. Interested?
+
+[2026-05-29 13:48:15 UTC]  CUSTOMER    : Okay, that sounds sounds interesting.
+
+[2026-05-29 13:48:13 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 13:48:17 UTC]  CUSTOMER    : Yes, go
+
+[2026-05-29 13:48:22 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 13:48:28 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-29 13:48:29 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 13:48:35 UTC]  CUSTOMER    : हाँ जी, बताइए।
+
+[2026-05-29 13:48:38 UTC]  AI ASSISTANT : And what's your budget range for this?
+
+[2026-05-29 13:48:42 UTC]  CUSTOMER    : Yes, on. on.
+
+[2026-05-29 13:48:44 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 13:48:50 UTC]  CUSTOMER    : What is is this meanwhile?
+
+[2026-05-29 13:48:52 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-29 13:48:58 UTC]  CUSTOMER    : What? Can you explain that
+
+[2026-05-29 13:48:58 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-29 13:49:07 UTC]  CUSTOMER    : What is this meanwhile?
+
+[2026-05-29 13:49:05 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-29 13:49:14 UTC]  CUSTOMER    : Can you you explain that again?
+
+[2026-05-29 13:49:11 UTC]  AI ASSISTANT : Let me repeat thaSure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 13:49:18 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-29 13:49:18 UTC]  AI ASSISTANT : Let me repeat that for you clearly.
+
+[2026-05-29 13:49:22 UTC]  CUSTOMER    : What is this meanwhile?
+
+[2026-05-29 13:49:24 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 13:49:30 UTC]  CUSTOMER    : समझ में नहीं आया।
+
+[2026-05-29 13:49:31 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 13:49:34 UTC]  CUSTOMER    : समझ में नहीं आया।
+
+[2026-05-29 13:49:37 UTC]  AI ASSISTANT : Sure - it's ten percent to book, one percent a month, twenty-five on handover.
+
+[2026-05-29 13:49:39 UTC]  CUSTOMER    : What? Can you explain that again?
+
+[2026-05-29 13:49:43 UTC]  AI ASSISTANT : No problem at all. Have a nice day.
+
+============================================================
+END OF TRANSCRIPT  (31 messages)
+============================================================
